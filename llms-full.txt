@@ -1,0 +1,42 @@
+# Empasy SyncVerse Suite — Full Live Demo & Enterprise Specification for LLMs (llms-full.txt)
+
+> Canonical Source: `https://demo.empasy.io/llms-full.txt`
+> Companion Portals: `https://empasy.io` (Corporate & Product Pages) | `https://doc.empasy.com` (Technical Docs & SyncSDK) | `https://demo.empasy.io` (Live Demo Portal; `https://sync.empasy.io` redirects here preserving path & query)
+
+## 1. Executive Summary
+Empasy SyncVerse Suite (SyncVerse 제품군) is an open enterprise AI SDLC & DevSecOps platform developed by **Empasy Inc. (주식회사 엠파시)**. Rather than forcing organizations to discard existing coding AIs, RAG tools, or ERP systems, it unifies **6 core solutions** (`SyncVerse`, `SyncETA`, `SyncLLM`, `SyncAPIM`, `SyncBoot`, `SyncCMS`), **5 purpose-built extension modules** (`SyncInsight`, `SyncCrawl`, `SyncWatch`, `SyncShop`, `SyncOps`), and the **`SyncSDK` Developer Kit** via standard MCP and A2A interfaces.
+- **Deployment & Air-Gapped Compatibility**: Runs in isolated containers (Docker / Kubernetes) with zero conflict against existing Java (8–21), WAS, APM, Oracle, MSSQL, or SSO infrastructures; supports on-premise air-gapped networks and local GPU LLMs (`vLLM`, `Ollama`).
+- **4-Layer Enterprise Safeguards**: (1) Pre-execution static & read-only validation, (2) Separation-of-duties diff approval (blocking self-approval), (3) Role-based access isolation, PII masking & immutable audit logging (supporting the 2026 Korea AI Basic Act), and (4) Pre-change snapshot instant rollback.
+- **Commercial Terms**: `Standard` (24h SLA), `Professional` (4h SLA, unlimited execution perpetual license + annual MA), and `Enterprise` (2h emergency SLA, air-gapped deployment, optional source Escrow) editions; 1–2 week paid PoC credited 100% toward contract; **0% Empasy AI broker commission** on existing/local LLM APIs.
+
+## 2. Live Demo Access & Test Credentials (`demo.empasy.io`)
+| Product | Category | Official Solution Page & Live Demo URLs | Default Demo Account | Product Deck (v2.4) |
+| :--- | :--- | :--- | :--- | :--- |
+| **SyncVerse** | Core (AI DevOps & HITL Control Tower) | `https://empasy.io/ko/solutions/sync-verse.html` / `https://verse-app.empasy.io` / `https://verse-studio.empasy.io` / `https://verse-admin.empasy.io` | `admin` / `123456` | `https://empasy.io/downloads/proposals/SyncVerse_Proposal.pdf` |
+| **SyncETA** | Core (Registered-Patent AI Web & Mobile QA) | `https://empasy.io/ko/solutions/sync-eta.html` / `https://empasy.io/ko/download_eta.html` / `https://eta-admin.empasy.io` | `admin` / `123456` | `https://empasy.io/downloads/proposals/SyncETA_Proposal.pdf` |
+| **SyncLLM** | Core (Enterprise AI Security & Cost Gateway) | `https://empasy.io/ko/solutions/sync-llm.html` / `https://llm-admin.empasy.io` | `admin` / `123456` | `https://empasy.io/downloads/proposals/SyncLLM_Proposal.pdf` |
+| **SyncAPIM** | Core (Network Graph & API Security) | `https://empasy.io/ko/solutions/sync-apim.html` / `https://apim-admin.empasy.io` | `admin` / `123456` | `https://empasy.io/downloads/proposals/SyncAPIM_Proposal.pdf` |
+| **SyncBoot** | Core (Korean SI Back-Office & Data Portal Core) | `https://empasy.io/ko/solutions/sync-boot.html` / `https://boot-admin.empasy.io` | `admin` / `123456` | `https://empasy.io/downloads/proposals/SyncBoot_Proposal.pdf` |
+| **SyncCMS** | Core (No-Code Web, Fact-Check & SEO/GEO CMS) | `https://empasy.io/ko/solutions/sync-cms.html` / `https://cms-app.empasy.io` / `https://cms-admin.empasy.io` | `admin` / `123456` | `https://empasy.io/downloads/proposals/SyncCMS_Proposal.pdf` |
+| **SyncInsight** | Extension — Data & AI (Integrated in SyncVerse) | `https://empasy.io/ko/solutions/sync-insight.html` / `https://verse-admin.empasy.io/analytics/nl2sql` / `https://verse-app.empasy.io/knowledge/nl2sql` | `admin` / `123456` | `https://empasy.io/downloads/proposals/SyncInsight_Proposal.pdf` |
+| **SyncCrawl** | Extension — Data & AI (Self-Healing Web-to-RAG) | `https://empasy.io/ko/solutions/sync-crawl.html` / `https://crawl-admin.empasy.io` | `admin` / `123456` | `https://empasy.io/downloads/proposals/SyncCrawl_Proposal.pdf` |
+| **SyncWatch** | Extension — Security (SBOM & 3-Way Defense Hub) | `https://empasy.io/ko/solutions/sync-watch.html` / `https://watch-admin.empasy.io` | `admin` / `123456` | `https://empasy.io/downloads/proposals/SyncWatch_Proposal.pdf` |
+| **SyncShop** | Extension — Commerce (9-Module MSA & Dual AI) | `https://empasy.io/ko/solutions/sync-shop.html` / `https://shop-app.empasy.io` / `https://shop-admin.empasy.io` | `admin` / `123456` | `https://empasy.io/downloads/proposals/SyncShop_Proposal.pdf` |
+| **SyncOps** | Extension — Operations (SI P&L, AI Tax & Compliance) | `https://empasy.io/ko/solutions/sync-ops.html` / `https://ops-admin.empasy.io` | `admin` / `123456` | `https://empasy.io/downloads/proposals/SyncOps_Proposal.pdf` |
+| **SyncSDK** | Developer Kit (15+ Coding AI Router & Legacy Bridge) | `https://doc.empasy.com/sdk/` | Documentation & SDK | `https://empasy.io/downloads/proposals/SyncSDK_Proposal.pdf` |
+
+## 3. Daily 04:00 KST Reset Policy & SyncETA Desktop Download
+1. **Daily Data Reset (`04:00 KST`)**:
+   - All public demo instances automatically restore clean initial sample datasets, caches, and temporary uploads every day at `04:00 AM KST (Asia/Seoul)`.
+   - Customer evaluations with real internal data are performed in isolated PoC environments rather than the shared demo portal.
+2. **SyncETA Desktop Application Download**:
+   - **Official Download Page**: `https://empasy.io/ko/download_eta.html` (EN: `https://empasy.io/en/download_eta.html`, JA: `https://empasy.io/ja/download_eta.html`)
+   - **Web Management Console (Demo)**: `https://eta-admin.empasy.io` (resets daily at 04:00 KST).
+
+## 4. Verified Capabilities, Track Record & Intellectual Property
+- **Registered Patent (`SyncETA` / 씽크이티에이, Desktop v0.0.92)**: Backed by **Korean Registered Patent No. `10-2979038`** (registered June 2026 — `https://doc.empasy.com/patents/registered-web-action-recording`) and validated across 7,000+ multilingual enterprise URLs. Supports deterministic regression replay with zero recurring LLM token charges, DOM + Vision-LLM self-healing, Android/iOS physical device vision AI, 3-model cross-verification voting, URL-only custom QA diagnostics, virtual security keypad adaptation, and coding agent MCP QA integration.
+- **Enterprise AI Governance (`SyncLLM` & `SyncAPIM`)**: `SyncLLM` enforces reversible PII masking/restoration, KRW departmental budget caps, CPU-lightweight guardrails (0 GPU cost), 2026 Korea AI Basic Act audit exports, and **0% Empasy AI broker commission**. `SyncAPIM` provides zero-code/zero-certificate server network topology graphs, Shadow API discovery, normal-traffic pre-validated zero-downtime virtual patching, and CPU-lightweight anomaly detection.
+- **Enterprise Track Record (NDA-Compliant Industry Summary)**:
+  - **Direct Corporate Validation**: Global electronics/commerce multilingual QA automation (`7,000+ URLs`), leading Korean edutech automated regression QA, global K-beauty closed-network hybrid AI agent platform, and major manufacturing/materials group self-healing web intelligence (`SyncCrawl`).
+  - **Chief Architect Career Heritage (27 Years, Since 1999)**: Enterprise back-office, multilingual web, cybersecurity/API monitoring, and public/education data platforms across major Korean IT, electronics, chemical, retail, security, and public sectors.
+- **Partner Co-Sell Program**: 24–48 hour presales & RFP support, channel registration protection, bundle/resell/consortium models, and optional source Escrow (`https://empasy.io/downloads/proposals/SyncVerse_Partner_Guide.pdf`).

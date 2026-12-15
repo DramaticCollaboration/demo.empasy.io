@@ -1,0 +1,2053 @@
+{
+  "portalMeta": {
+    "title": "엠파시 SyncVerse 제품군 통합 데모 포털",
+    "portalSubdomain": "demo.empasy.io",
+    "corporateSiteUrl": "https://empasy.io",
+    "techDocsUrl": "https://doc.empasy.com",
+    "contactEmail": "poh@empasy.com",
+    "resetScheduleNotice": "체험 환경에서 입력·수정한 데이터는 매일 오전 4시(한국 시간)에 초기 상태로 돌아갑니다.",
+    "defaultMasterId": "admin",
+    "defaultMasterCode": "123456"
+  },
+  "productGroups": [
+    {
+      "key": "flagship",
+      "navLabel": "핵심 솔루션",
+      "title": "핵심 솔루션 6종",
+      "description": "현장 프로젝트에서 가장 먼저 도입되는 핵심 6개 제품(협업·QA·AI·API 보안·백오피스·웹)입니다. 설치 없이 라이브 환경을 바로 체험할 수 있습니다."
+    },
+    {
+      "key": "data-ai",
+      "navLabel": "데이터 · AI 모듈",
+      "title": "데이터 · AI 확장 모듈",
+      "description": "자연어 기반 데이터 조회와 공개 웹 데이터 자동 수집을 지원합니다."
+    },
+    {
+      "key": "security",
+      "navLabel": "보안 관리 모듈",
+      "title": "보안 관리 확장 모듈",
+      "description": "국내외 최신 보안 취약점 수집과 개발·운영 방어 규칙 관리를 지원합니다."
+    },
+    {
+      "key": "operations",
+      "navLabel": "업무 · 서비스 모듈",
+      "title": "업무 · 서비스 확장 모듈",
+      "description": "마진 기준을 지키는 쇼핑몰 운영과 SI 프로젝트 손익·보증보험 관리를 지원합니다."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "scenario-backoffice-flow",
+      "categoryBadge": "주력 조합 · 사내 업무 시스템",
+      "title": "사내 관리자 구축과 협업·변경 승인",
+      "painPoint": "사내 관리 화면을 새로 만들 때마다 로그인·권한·결재를 반복 개발하고 변경 이력을 추적하기 어렵습니다.",
+      "expectedOutcome": "표준 권한·전자결재 기반으로 빠르게 시작하고, 통합 워크스페이스에서 정리한 변경을 전후 비교 후 안전하게 승인합니다.",
+      "targetPersona": "IT 기획자 · 개발팀장 · 시스템 관리자",
+      "summary": "SyncBoot의 표준 조직·권한·전자결재 화면을 확인한 뒤, SyncVerse 통합 워크스페이스와 승인 센터에서 변경 전후 비교 및 단계별 승인 흐름을 이어서 체험합니다.",
+      "estimatedMinutes": 5,
+      "workflowFlowLabel": "1. 조직·권한·전자결재 (SyncBoot) → 2. 요구사항·작업 협업 (SyncVerse) → 3. 변경 검토·단계별 승인 (SyncVerse)",
+      "roleSwitchTip": "",
+      "hasApprovalGuideLink": false,
+      "steps": [
+        {
+          "stepOrder": 1,
+          "productId": "sync-boot",
+          "productName": "SyncBoot",
+          "actionTitle": "조직도 연계 메뉴 권한 및 전자결재 확인",
+          "actionDetail": "부서·직무별 메뉴 권한 설정과 한국형 전자결재, 운영 리포트 화면을 직접 확인합니다.",
+          "subdomain": "boot-admin.empasy.io",
+          "demoUrl": "https://boot-admin.empasy.io/showcase/approval-wizard",
+          "menuPath": "샘플 > 전자결재 · 시스템 관리 > 사용자",
+          "tryPoint": "기안·다단계 결재선 지정 흐름과 부서·역할별 메뉴 권한 설정을 확인할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 2,
+          "productId": "sync-verse",
+          "productName": "SyncVerse",
+          "actionTitle": "통합 워크스페이스에서 요구사항·작업 협업 확인",
+          "actionDetail": "기획·개발·품질 담당자가 대화로 요구사항을 정리하고 이슈·배포 흐름을 추적하는 메인 작업 공간을 체험합니다.",
+          "subdomain": "verse-app.empasy.io",
+          "demoUrl": "https://verse-app.empasy.io",
+          "secondaryLink": {
+            "label": "코드 스튜디오 ↗",
+            "url": "https://verse-studio.empasy.io"
+          },
+          "menuPath": "워크스페이스 · 이슈 보드 · 승인",
+          "tryPoint": "대화형 워크스페이스와 이슈·배포 현황을 확인하고, 필요 시 코드 스튜디오도 함께 점검할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 3,
+          "productId": "sync-verse",
+          "productName": "SyncVerse",
+          "actionTitle": "변경 전후 비교 및 담당자 단계별 승인",
+          "actionDetail": "수정 요청의 변경 전후 차이를 비교하고 담당자 승인을 거쳐 반영·이력을 남기는 관리 콘솔 흐름을 체험합니다.",
+          "subdomain": "verse-admin.empasy.io",
+          "demoUrl": "https://verse-admin.empasy.io/governance/hitl-approval",
+          "menuPath": "시스템 관리 콘솔 > 작업 승인",
+          "tryPoint": "승인 대기 목록에서 변경 전후 비교 화면과 승인·반려 처리 절차를 확인할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario-web-qa-flow",
+      "categoryBadge": "주력 조합 · 웹사이트 · 품질 점검",
+      "title": "웹사이트 발행과 자동 품질·재검증",
+      "painPoint": "홈페이지나 다국어 페이지를 수정할 때마다 검색 노출 누락과 화면 깨짐을 사람이 일일이 확인해야 합니다.",
+      "expectedOutcome": "게시 전 검색·접근성 항목을 점검하고, SyncETA로 배포 직후 링크·글자 겹침을 전수 검사해 버그 칸반에서 즉시 재검증합니다.",
+      "targetPersona": "웹 운영자 · 홍보/마케팅 · 품질 점검 담당자",
+      "summary": "SyncCMS에서 원고 검수와 다국어 관리·품질 점검을 확인한 뒤, SyncETA에서 링크·글자 겹침 전수 검사와 버그 칸반 재검증 흐름을 점검합니다.",
+      "estimatedMinutes": 5,
+      "workflowFlowLabel": "1. 콘텐츠 검수·다국어·품질 점검 (SyncCMS) → 2. 링크·화면 전수 검사 및 버그 칸반 재검증 (SyncETA)",
+      "roleSwitchTip": "",
+      "hasApprovalGuideLink": false,
+      "steps": [
+        {
+          "stepOrder": 1,
+          "productId": "sync-cms",
+          "productName": "SyncCMS",
+          "actionTitle": "원고 검수 및 검색·접근성 사전 점검",
+          "actionDetail": "여러 사이트의 콘텐츠를 한곳에서 관리하고 게시 전 검색·접근성 점검 결과와 다국어 번역을 확인합니다.",
+          "subdomain": "cms-admin.empasy.io",
+          "demoUrl": "https://cms-admin.empasy.io/cms/content",
+          "secondaryLink": {
+            "label": "발행 웹사이트 보기 ↗",
+            "url": "https://cms-app.empasy.io"
+          },
+          "menuPath": "콘텐츠 관리 · 품질 점검 · 다국어 관리",
+          "tryPoint": "원고 목록과 다국어 관리, 품질 진단 점수를 확인하고 실제 발행된 웹사이트 화면과 비교할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 2,
+          "productId": "sync-eta",
+          "productName": "SyncETA",
+          "actionTitle": "링크·글자 겹침 전수 검사 및 버그 칸반 재검증",
+          "actionDetail": "배포 직후 하위 링크 404와 글자 겹침을 자동 검출하고, 결함 스크린샷이 첨부된 티켓에서 [지금 확인]으로 즉시 재검증합니다.",
+          "subdomain": "eta-admin.empasy.io",
+          "demoUrl": "https://eta-admin.empasy.io/eta/dashboard",
+          "secondaryLink": {
+            "label": "PC 앱 다운로드 ↗",
+            "url": "https://empasy.io/ko/download_eta.html"
+          },
+          "menuPath": "프로젝트 대시보드 · 결함 진단 · 버그 칸반",
+          "tryPoint": "웹 콘솔에서 진단 리포트를 확인할 수 있으며, PC에서 직접 시나리오를 녹화하려면 데스크톱 앱을 설치해 이용할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario-data-ai-flow",
+      "categoryBadge": "데이터 · AI 3종 완결",
+      "title": "외부 데이터 수집부터 대화형 분석·AI 통제",
+      "painPoint": "외부 웹 데이터 수집, 사내 데이터 조회, AI 비용·개인정보 통제가 제각각 흩어져 있어 분석부터 거버넌스까지 이어 보기 어렵습니다.",
+      "expectedOutcome": "SyncCrawl로 모은 공개 데이터와 사내 DB를 SyncVerse 통합 분석(SyncInsight)으로 조회하고, SyncLLM에서 AI 비용과 개인정보 마스킹을 한눈에 통제합니다.",
+      "targetPersona": "데이터 분석가 · 기획 담당자 · AI 운영자",
+      "summary": "SyncCrawl에서 자동 수집·정제된 문서를 확인하고, SyncVerse에 통합된 SyncInsight에서 한국어 데이터 조회를 체험한 뒤 SyncLLM에서 개인정보 마스킹 이력을 점검합니다.",
+      "estimatedMinutes": 6,
+      "workflowFlowLabel": "1. 웹 데이터 수집·정제 (SyncCrawl) → 2. 대화형 데이터 조회 (SyncInsight · SyncVerse 통합) → 3. AI 비용·개인정보 마스킹 (SyncLLM)",
+      "roleSwitchTip": "",
+      "hasApprovalGuideLink": false,
+      "steps": [
+        {
+          "stepOrder": 1,
+          "productId": "sync-crawl",
+          "productName": "SyncCrawl",
+          "actionTitle": "웹 데이터 자동 수집 및 정제 문서 확인",
+          "actionDetail": "수집 허용 기준과 속도 제한을 지키며 공개 웹 데이터를 모으고, 광고·노이즈를 제거한 정형 문서를 확인합니다.",
+          "subdomain": "crawl-admin.empasy.io",
+          "demoUrl": "https://crawl-admin.empasy.io/crawl/document",
+          "menuPath": "수집 결과 > 수집 문서 · 안전 수집 정책",
+          "tryPoint": "정규화·비식별화된 수집 문서와 수집 사이트별 주기·안전 정책 설정을 점검할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 2,
+          "productId": "sync-insight",
+          "productName": "SyncInsight",
+          "integrationBadge": "SyncVerse 통합",
+          "actionTitle": "한국어 질문으로 데이터 조회 및 연결 DB 확인",
+          "actionDetail": "SyncVerse 관리 콘솔 내 [데이터 분석] 메뉴에서 일상 언어로 질문해 표·차트와 조회 근거, 연결된 사내 DB 현황을 확인합니다.",
+          "subdomain": "verse-admin.empasy.io",
+          "demoUrl": "https://verse-admin.empasy.io/analytics/nl2sql",
+          "secondaryLink": {
+            "label": "워크스페이스 조회 ↗",
+            "url": "https://verse-app.empasy.io/knowledge/nl2sql"
+          },
+          "menuPath": "SyncVerse 콘솔 > 데이터 분석 > 데이터 질문 · DB 연결",
+          "tryPoint": "추천 질문을 선택해 표·차트가 생성되는 과정과 DB 연결 메뉴의 전사 업무 DB 목록을 확인할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 3,
+          "productId": "sync-llm",
+          "productName": "SyncLLM",
+          "actionTitle": "AI 사용량·유사 질의 캐시 재사용 및 개인정보 마스킹 확인",
+          "actionDetail": "모델별 호출 현황, 유사 질의 캐시 재사용 절감 지표, 외부 전송 전 민감정보 자동 마스킹 이력을 확인합니다.",
+          "subdomain": "llm-admin.empasy.io",
+          "demoUrl": "https://llm-admin.empasy.io/llm/request-logs",
+          "menuPath": "대시보드 · 사용 이력 · AI 서비스 연결",
+          "tryPoint": "민감정보가 전송 전 자동 비식별 처리되는 사용 이력과 예비 모델 전환 설정을 점검할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario-security-flow",
+      "categoryBadge": "보안 관리 2종 완결",
+      "title": "최신 취약점 대응과 외부 연동 API 보안",
+      "painPoint": "매일 쏟아지는 국내외 보안 취약점 공지와 문서에서 빠진 숨은 외부 연동 경로를 따로 관리하다 대응이 늦어집니다.",
+      "expectedOutcome": "SyncWatch가 신규 취약점을 점검·차단 규칙으로 정리하고, SyncAPIM에서 관리 누락 연동 경로와 공격 탐지 이력을 즉시 점검합니다.",
+      "targetPersona": "보안 담당자 · 인프라 운영자 · API 설계자",
+      "summary": "SyncWatch에서 최신 보안 취약점 원장과 점검 규칙을 검토한 뒤, SyncAPIM에서 숨은 외부 연동 경로와 실시간 위협 탐지 이력을 이어서 확인합니다.",
+      "estimatedMinutes": 4,
+      "workflowFlowLabel": "1. 취약점 경보 수집·점검 규칙화 (SyncWatch) → 2. 숨은 연동 경로 탐색·위협 탐지 (SyncAPIM)",
+      "roleSwitchTip": "",
+      "hasApprovalGuideLink": false,
+      "steps": [
+        {
+          "stepOrder": 1,
+          "productId": "sync-watch",
+          "productName": "SyncWatch",
+          "actionTitle": "국내외 보안 경보 수집 및 점검 규칙 검토",
+          "actionDetail": "국내외 공식 보안 경보 채널에서 신규 취약점을 자동 수집하고, 사전 점검 규칙과 외부 연동 방어 규칙을 관리합니다.",
+          "subdomain": "watch-admin.empasy.io",
+          "demoUrl": "https://watch-admin.empasy.io/watch/advisories",
+          "menuPath": "보안 이슈 목록 · 점검 규칙 관리 · 배포 이력",
+          "tryPoint": "수집된 취약점 원장의 위험도 분류와 사전 검증을 거친 점검 규칙·배포 이력을 확인할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 2,
+          "productId": "sync-apim",
+          "productName": "SyncAPIM",
+          "actionTitle": "관리 누락 연동 경로 확인 및 위협 탐지 이력 조회",
+          "actionDetail": "실제 통신 기록에서 문서에 빠진 숨은 연동 목록을 자동 파악하고, 규격 불일치·민감정보 노출과 비정상 공격 탐지 내역을 확인합니다.",
+          "subdomain": "apim-admin.empasy.io",
+          "demoUrl": "https://apim-admin.empasy.io/apim/endpoints",
+          "menuPath": "연동 목록 · 연동 규격 점검 · 위협 탐지 이력",
+          "tryPoint": "통신 기록에서 발견된 미관리 연동 목록과 비정상 접근 탐지 이벤트를 확인할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario-commerce-flow",
+      "categoryBadge": "업무 · 커머스 운영",
+      "title": "마진 보호 쇼핑몰 운영과 스토어 자동 점검",
+      "painPoint": "프로모션 때마다 할인율 실수로 원가 이하 판매 위험이 생기고, 행사 오픈 직후 스토어 화면 깨짐을 놓치기 쉽습니다.",
+      "expectedOutcome": "최소 마진 기준으로 안전하게 가격·행사를 운영하고, 구매자 스토어 반영 확인부터 SyncETA 자동 점검까지 한 흐름으로 검증합니다.",
+      "targetPersona": "이커머스 운영자 · 상품 MD · QA 담당자",
+      "summary": "SyncShop 관리 콘솔에서 상품·가격·타임딜을 확인하고, 구매자 쇼핑몰 화면을 직접 점검한 뒤 SyncETA에서 행사 화면 자동 점검 흐름을 이어서 체험합니다.",
+      "estimatedMinutes": 5,
+      "workflowFlowLabel": "1. 상품·마진·프로모션 관리 (SyncShop) → 2. 구매자 스토어 반영 확인 (SyncShop 스토어) → 3. 행사 화면 자동 점검 (SyncETA)",
+      "roleSwitchTip": "",
+      "hasApprovalGuideLink": false,
+      "steps": [
+        {
+          "stepOrder": 1,
+          "productId": "sync-shop",
+          "productName": "SyncShop",
+          "actionTitle": "최소 마진 기준 확인 및 상품·프로모션 관리",
+          "actionDetail": "상품별 최소 마진 기준을 확인하며 판매가와 재고를 관리하고, 타임딜·쿠폰 행사와 주문 출고를 한 화면에서 운영합니다.",
+          "subdomain": "shop-admin.empasy.io",
+          "demoUrl": "https://shop-admin.empasy.io/pms/product",
+          "menuPath": "상품 > 상품 목록 · 프로모션 > 타임딜·쿠폰",
+          "tryPoint": "상품별 판매가·재고 목록과 타임딜·주문 처리 메뉴의 운영 화면을 확인할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 2,
+          "productId": "sync-shop",
+          "productName": "SyncShop",
+          "actionTitle": "구매자 쇼핑몰 화면 및 장바구니 흐름 확인",
+          "actionDetail": "관리 콘솔에서 설정한 상품과 프로모션이 실제 구매자 쇼핑몰 화면과 장바구니·주문 흐름에 반영된 모습을 체험합니다.",
+          "subdomain": "shop-app.empasy.io",
+          "demoUrl": "https://shop-app.empasy.io",
+          "menuPath": "구매자 쇼핑몰 메인 · 상품 상세 · 장바구니",
+          "tryPoint": "상품 탐색과 장바구니 담기 기능을 확인하고, 동일한 체험 계정으로 로그인해 주문 흐름까지 점검할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 체험 계정",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 3,
+          "productId": "sync-eta",
+          "productName": "SyncETA",
+          "actionTitle": "프로모션·결제 화면 자동 점검 및 결함 추적",
+          "actionDetail": "행사 오픈 전후로 상품·결제 페이지의 하위 링크 404와 글자 겹침을 자동 검사하고, 검출된 결함을 버그 칸반에서 즉시 재검증합니다.",
+          "subdomain": "eta-admin.empasy.io",
+          "demoUrl": "https://eta-admin.empasy.io/eta/dashboard",
+          "secondaryLink": {
+            "label": "PC 앱 다운로드 ↗",
+            "url": "https://empasy.io/ko/download_eta.html"
+          },
+          "menuPath": "프로젝트 대시보드 · 결함 진단 · 버그 칸반",
+          "tryPoint": "정기 점검 리포트와 자동 발권된 결함 티켓의 [지금 확인] 재검증 흐름을 확인할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario-si-ops-flow",
+      "categoryBadge": "업무 · SI 프로젝트 경영",
+      "title": "SI 프로젝트 손익·인력 관리와 경영 질의",
+      "painPoint": "프로젝트별 투입 공수·원가와 보증보험 만기일이 여러 엑셀 파일에 흩어져 있어 적자 위험과 법정 기한을 뒤늦게 파악하게 됩니다.",
+      "expectedOutcome": "SyncBoot 권한 구조 위에서 프로젝트 손익·보증 기한·인력 간트를 통합 관리하고, SyncVerse 통합 분석(SyncInsight)으로 경영 요약 리포트를 즉시 확인합니다.",
+      "targetPersona": "임원 · 사업 총괄(PMO) · 프로젝트 매니저 · 재무 담당자",
+      "summary": "SyncBoot에서 직책별 권한 기반을 확인한 뒤, SyncOps에서 프로젝트 손익·보증 기한·인력 간트를 점검하고 SyncVerse 통합 SyncInsight에서 경영 분석 리포트를 이어서 확인합니다.",
+      "estimatedMinutes": 5,
+      "workflowFlowLabel": "1. 직책별 권한 기반 확인 (SyncBoot) → 2. 손익·보증 기한·인력 간트 (SyncOps) → 3. 경영 분석 리포트 (SyncInsight · SyncVerse 통합)",
+      "roleSwitchTip": "",
+      "hasApprovalGuideLink": false,
+      "steps": [
+        {
+          "stepOrder": 1,
+          "productId": "sync-boot",
+          "productName": "SyncBoot",
+          "actionTitle": "직책·부서별 접근 권한과 감사 이력 확인",
+          "actionDetail": "임원·PM·재무 담당자별 조회 범위를 제어하는 표준 조직도·메뉴 권한 구조와 관리자 작업 이력을 확인합니다.",
+          "subdomain": "boot-admin.empasy.io",
+          "demoUrl": "https://boot-admin.empasy.io/system/user",
+          "menuPath": "시스템 관리 > 사용자·권한 · 작업 이력",
+          "tryPoint": "조직도 연계 사용자 목록과 역할별 메뉴·버튼 권한 제어 화면을 확인할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 2,
+          "productId": "sync-ops",
+          "productName": "SyncOps",
+          "actionTitle": "계약 대비 실투입 손익 및 보증·인력 간트 점검",
+          "actionDetail": "프로젝트별 수익성 매트릭스, 4대 보증보험·하도급 기한 알림, 기술 등급 기반 인력 배정 간트를 한 화면에서 확인합니다.",
+          "subdomain": "ops-admin.empasy.io",
+          "demoUrl": "https://ops-admin.empasy.io/executive/profit-matrix",
+          "menuPath": "프로젝트 손익표 · 보증·하도급 기한 · 인력 배정 일정",
+          "tryPoint": "공수 초과 위험 프로젝트의 위험도 상태 표와 만기 임박 보증보험 알림, 월별 인력 간트를 확인할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 3,
+          "productId": "sync-insight",
+          "productName": "SyncInsight",
+          "integrationBadge": "SyncVerse 통합",
+          "actionTitle": "연결된 사업 DB 기반 경영 요약 리포트 확인",
+          "actionDetail": "SyncVerse 관리 콘솔 [데이터 분석]에 읽기 전용으로 연결된 SyncOps DB 기준으로 지표 변동 원인 요약 리포트와 출처를 확인합니다.",
+          "subdomain": "verse-admin.empasy.io",
+          "demoUrl": "https://verse-admin.empasy.io/analytics/research",
+          "menuPath": "SyncVerse 콘솔 > 데이터 분석 > 분석 보고서 · 데이터 흐름",
+          "tryPoint": "요약 리포트와 데이터 출처 지도에서 각 지표가 어떤 업무 데이터로부터 산출되었는지 확인할 수 있습니다.",
+          "recommendedAccount": {
+            "roleLabel": "공통 관리자",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        }
+      ]
+    }
+  ],
+  "topologyNodes": [
+    {
+      "id": "node-sync-verse",
+      "productId": "sync-verse",
+      "label": "SyncVerse",
+      "tierLevel": 1,
+      "roleSummary": "5단계 설계 · 15종+ 코딩 AI · 승인",
+      "shortTag": "AI 협업·승인",
+      "architectureZone": "flagship",
+      "isHub": true,
+      "subdomain": "verse.empasy.io",
+      "connectedTo": [
+        "sync-eta",
+        "sync-boot",
+        "sync-cms",
+        "sync-insight",
+        "sync-llm",
+        "sync-crawl",
+        "sync-apim",
+        "sync-watch",
+        "sync-shop",
+        "sync-ops"
+      ],
+      "protocolLabel": "REST · MCP 허브"
+    },
+    {
+      "id": "node-sync-eta",
+      "productId": "sync-eta",
+      "label": "SyncETA",
+      "tierLevel": 1,
+      "roleSummary": "특허 등록 웹·실기기 자동 QA",
+      "shortTag": "특허 자동 QA",
+      "architectureZone": "flagship",
+      "subdomain": "eta.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-cms",
+        "sync-shop"
+      ],
+      "protocolLabel": "REST · PC 앱"
+    },
+    {
+      "id": "node-sync-llm",
+      "productId": "sync-llm",
+      "label": "SyncLLM",
+      "tierLevel": 1,
+      "roleSummary": "중개수수료 0% · AI 기본법 감사",
+      "shortTag": "AI 게이트웨이",
+      "architectureZone": "flagship",
+      "subdomain": "llm.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-insight",
+        "sync-crawl",
+        "sync-cms"
+      ],
+      "protocolLabel": "AI 중계 · MCP"
+    },
+    {
+      "id": "node-sync-apim",
+      "productId": "sync-apim",
+      "label": "SyncAPIM",
+      "tierLevel": 1,
+      "roleSummary": "서버 통신 지도 · 오탐 사전검증 차단",
+      "shortTag": "API 보안",
+      "architectureZone": "flagship",
+      "subdomain": "apim.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-watch",
+        "sync-boot"
+      ],
+      "protocolLabel": "REST · 보안 연동"
+    },
+    {
+      "id": "node-sync-boot",
+      "productId": "sync-boot",
+      "label": "SyncBoot",
+      "tierLevel": 1,
+      "roleSummary": "50여 종+ 한국형 SI 기반 · 권한",
+      "shortTag": "공통 기반",
+      "architectureZone": "flagship",
+      "isFoundation": true,
+      "subdomain": "boot.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-ops",
+        "sync-cms",
+        "sync-shop",
+        "sync-apim"
+      ],
+      "protocolLabel": "공통 권한 · REST"
+    },
+    {
+      "id": "node-sync-cms",
+      "productId": "sync-cms",
+      "label": "SyncCMS",
+      "tierLevel": 1,
+      "roleSummary": "노코드 · AI 팩트체크 · SEO/GEO",
+      "shortTag": "콘텐츠 관리",
+      "architectureZone": "flagship",
+      "subdomain": "cms.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-eta",
+        "sync-boot",
+        "sync-llm"
+      ],
+      "protocolLabel": "REST · MCP"
+    },
+    {
+      "id": "node-sync-insight",
+      "productId": "sync-insight",
+      "label": "SyncInsight",
+      "tierLevel": 2,
+      "roleSummary": "한글(HWPX)·DB 자연어 분석",
+      "shortTag": "데이터 분석",
+      "architectureZone": "data-ai",
+      "subdomain": "insight.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-crawl",
+        "sync-llm",
+        "sync-ops"
+      ],
+      "protocolLabel": "SyncVerse 통합"
+    },
+    {
+      "id": "node-sync-crawl",
+      "productId": "sync-crawl",
+      "label": "SyncCrawl",
+      "tierLevel": 2,
+      "roleSummary": "1회 AI 학습·저비용 고정 수집",
+      "shortTag": "웹 수집",
+      "architectureZone": "data-ai",
+      "subdomain": "crawl.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-insight",
+        "sync-llm"
+      ],
+      "protocolLabel": "REST · MCP"
+    },
+    {
+      "id": "node-sync-watch",
+      "productId": "sync-watch",
+      "label": "SyncWatch",
+      "tierLevel": 2,
+      "roleSummary": "SBOM 대조 · AI/API/코드 3방향 방어",
+      "shortTag": "취약점 방어",
+      "architectureZone": "security",
+      "subdomain": "watch.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-apim"
+      ],
+      "protocolLabel": "취약점 수집 · MCP"
+    },
+    {
+      "id": "node-sync-shop",
+      "productId": "sync-shop",
+      "label": "SyncShop",
+      "tierLevel": 3,
+      "roleSummary": "9모듈 MSA 자사몰 · 마진 보호",
+      "shortTag": "자사몰 MSA",
+      "architectureZone": "operations",
+      "subdomain": "shop.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-eta",
+        "sync-boot"
+      ],
+      "protocolLabel": "REST · MCP"
+    },
+    {
+      "id": "node-sync-ops",
+      "productId": "sync-ops",
+      "label": "SyncOps",
+      "tierLevel": 3,
+      "roleSummary": "이중 단가 손익 · AI 세무 · 90일 자금",
+      "shortTag": "SI 경영 ERP",
+      "architectureZone": "operations",
+      "subdomain": "ops.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-boot",
+        "sync-insight"
+      ],
+      "protocolLabel": "REST · MCP"
+    }
+  ],
+  "products": [
+    {
+      "id": "sync-verse",
+      "name": "SyncVerse",
+      "subtitle": "5단계 설계 스튜디오 · 15종+ 코딩 AI 격리 · 승인·이력 통합 플랫폼",
+      "englishRoleBadge": "SyncVerse 제품군 핵심 솔루션 · 협업 및 승인 통합 관리",
+      "category": "flagship",
+      "tierBadge": "핵심 솔루션",
+      "subdomain": "verse.empasy.io",
+      "repoPath": "sync-verse",
+      "canonicalApiPrefix": "/api/v1/verse",
+      "docUrl": "https://doc.empasy.com/syncverse/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncVerse_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-verse",
+      "faIconClass": "fas fa-network-wired",
+      "techTags": [],
+      "summary": "요구사항부터 5단계 설계 스튜디오, 15종+ 코딩 AI 격리·자유 교체, AI DBA 무중단 DB 변경 점검, 작성자 본인 승인 차단(직무분리)과 스냅샷 복구, Word·Excel 산출물 자동 최신화까지 하나의 협업 공간에서 통제합니다.",
+      "coreCapabilities": [
+        "5단계 설계 스튜디오 & Word·Excel 산출물 자동 최신화",
+        "15종+ 코딩 AI 격리·자유 교체 & AI DBA 무중단 DB 점검",
+        "작성자 본인 승인 차단(직무분리) · 스냅샷 즉시 복구"
+      ],
+      "vsLegacyTitle": "기존 업무 방식",
+      "vsLegacyPoints": [
+        "요구사항 문서, 시스템 변경, 테스트 결과, 승인 기록이 여러 도구에 흩어져 진행 현황을 파악하기 어렵습니다.",
+        "수정 사항이 반영된 뒤 문제가 생겼을 때 누가 무엇을 바꿨는지 추적하고 되돌리는 데 시간이 오래 걸립니다.",
+        "운영 화면, 웹사이트, 테스트 도구를 각각 따로 로그인해 관리해야 합니다."
+      ],
+      "vsAgentTitle": "SyncVerse 도입 후",
+      "vsAgentPoints": [
+        "5단계 설계 스튜디오로 요구사항·화면·데이터·API 설계를 정리하고 Word·Excel 산출물을 자동 최신화합니다.",
+        "Claude·Codex·Gemini·사내 로컬 LLM 등 15종+ 코딩 AI를 격리 환경에서 자유롭게 교체하며, AI DBA가 DB 스키마 변경의 무중단 안전성을 사전 점검합니다.",
+        "작성자 본인 승인 차단(직무분리)과 변경 전후 비교, 스냅샷 복구로 운영 반영 리스크를 체계적으로 통제합니다."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "5단계 설계 스튜디오 & 산출물 자동 최신화",
+          "description": "요구사항 정리부터 화면·테이블·API·테스트 기준까지 5단계로 설계를 구조화하고, Word·Excel 공식 프로젝트 산출물을 코드 변경과 함께 자동 최신화합니다."
+        },
+        {
+          "badgeNo": "02",
+          "title": "15종+ 코딩 AI 격리·자유 교체 & AI DBA 점검",
+          "description": "상용·로컬 15종+ 코딩 AI를 샌드박스 격리 환경에서 벤더 종속 없이 자유롭게 교체하고, AI DBA가 DB 스키마 변경 전 잠금·무중단 영향도를 사전 점검합니다."
+        },
+        {
+          "badgeNo": "03",
+          "title": "직무분리 승인 · 스냅샷 복구 · 독립 QA 게이트",
+          "description": "작성자 본인의 자가 승인을 시스템으로 차단하고, 변경 전후 비교와 스냅샷 복구, SyncETA·SyncWatch 연동 독립 검증 게이트로 기존 코딩 에이전트 도입 조직의 안전망 역할도 수행합니다."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "업무 요청 정리",
+          "description": "기획자나 운영자가 필요한 변경 사항을 입력하면 작업 목록과 검토용 초안이 정리됩니다."
+        },
+        {
+          "stepNo": 2,
+          "title": "자동 점검 및 변경 내용 비교",
+          "description": "실제 반영 전 품질·보안 점검 결과와 변경 전후 비교 내역을 담당자에게 보여 줍니다."
+        },
+        {
+          "stepNo": 3,
+          "title": "담당자 승인 후 반영",
+          "description": "권한이 있는 담당자가 승인하면 변경 사항이 반영되며, 모든 이력이 승인·변경 이력으로 남습니다."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "이미 Claude Code·Cursor 같은 코딩 에이전트를 쓰고 있는 팀에도 도움이 되나요?",
+          "answer": "네. SyncVerse는 코딩 에이전트의 경쟁재가 아니라 보완재로 설계되었습니다. 미도입 조직은 로컬·상용 LLM을 직접 연결해 시작하고, 기 도입 조직은 MCP·A2A로 연결해 독립 QA·직무분리 승인·AI DBA 점검 게이트로 바로 활용할 수 있습니다."
+        },
+        {
+          "question": "중요한 시스템 변경이 작성자 혼자 승인하거나 사람 확인 없이 반영되나요?",
+          "answer": "아니요. 작성자 본인 승인 차단(직무분리)과 단계별 담당자 확인이 적용되며, 운영 반영 전 변경 전후 비교와 스냅샷 복구 기능을 통해 이상 징후 발생 시 즉시 되돌릴 수 있습니다."
+        },
+        {
+          "question": "사내 폐쇄망 환경과 소스 임치(Escrow) 지원도 가능한가요?",
+          "answer": "네. 클라우드 구독(Standard)뿐 아니라 사내 온프레미스 구축(Professional)과 폐쇄망·A2A·소스 임치(Enterprise)까지 지원하며, 유상 PoC 비용은 본계약 전환 시 전액 차감됩니다."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "총괄 관리자",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "전체 대시보드 조회, 최종 승인 및 모든 관리 메뉴를 체험할 수 있습니다."
+        },
+        {
+          "roleTitle": "서비스 기획자",
+          "accountId": "sync_planner",
+          "demoAccessCode": "123456",
+          "scopeSummary": "요구사항 등록 및 기획 단계 검토·승인 흐름을 확인합니다."
+        },
+        {
+          "roleTitle": "개발 리드",
+          "accountId": "sync_techlead",
+          "demoAccessCode": "123456",
+          "scopeSummary": "변경 전후 내역 검토 및 기술 단계 승인 권한으로 로그인합니다."
+        },
+        {
+          "roleTitle": "품질 담당자",
+          "accountId": "sync_qa",
+          "demoAccessCode": "123456",
+          "scopeSummary": "테스트 결과 확인 및 품질 검토 단계를 체험합니다."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "verse-app",
+          "label": "통합 워크스페이스",
+          "description": "기획·개발·품질·운영 담당자가 대화로 요구사항을 정리하고 변경 검토·승인까지 진행하는 메인 작업 공간입니다.",
+          "badgeText": "verse-app.empasy.io",
+          "cloudUrl": "https://verse-app.empasy.io",
+          "buttonLabel": "워크스페이스 열기",
+          "isPrimary": true,
+          "isDownload": false
+        },
+        {
+          "id": "verse-studio",
+          "label": "코드 스튜디오",
+          "description": "워크스페이스 대화에서 생성된 작업 브랜치의 코드를 수정·검증하고 PR을 생성하는 전용 환경입니다.",
+          "badgeText": "verse-studio.empasy.io",
+          "cloudUrl": "https://verse-studio.empasy.io",
+          "buttonLabel": "스튜디오 열기",
+          "isPrimary": false,
+          "isDownload": false
+        },
+        {
+          "id": "verse-admin",
+          "label": "시스템 관리 콘솔",
+          "description": "에이전트 상태 모니터링, 승인 이력 조회, 권한 및 시스템 정책을 관리하는 관리자 콘솔입니다.",
+          "badgeText": "verse-admin.empasy.io",
+          "cloudUrl": "https://verse-admin.empasy.io",
+          "buttonLabel": "관리 콘솔 열기",
+          "isPrimary": false,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-eta",
+      "name": "SyncETA",
+      "subtitle": "특허 등록 AI 테스트 자동화 · 웹·실기기(Android/iOS) 노코드 QA 플랫폼",
+      "englishRoleBadge": "SyncVerse 제품군 핵심 솔루션 · AI 테스트 자동화 · 노코드 웹 E2E QA",
+      "category": "flagship",
+      "tierBadge": "핵심 솔루션",
+      "subdomain": "eta.empasy.io",
+      "repoPath": "sync-eta",
+      "canonicalApiPrefix": "/api/v1/eta",
+      "docUrl": "https://doc.empasy.com/synceta/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncETA_Proposal.pdf",
+      "demoMode": "hybrid",
+      "downloadAssets": [
+        {
+          "id": "sync-eta-official-download",
+          "label": "SyncETA 데스크톱 앱 다운로드 (엠파시 공식)",
+          "versionBadge": "Windows · macOS",
+          "platformBadge": "empasy.io 공식 페이지",
+          "description": "브라우저 동작 녹화, 엑셀·한 줄 문장 테스트 변환, 링크·화면 결함 전수 검사, 버그 칸반 원클릭 재검증을 바로 시작할 수 있는 공식 앱을 내려받습니다.",
+          "downloadUrl": "https://empasy.io/ko/download_eta.html",
+          "buttonLabel": "SyncETA 다운로드",
+          "isDirectDownload": false,
+          "isPrimary": true
+        }
+      ],
+      "iconBoxClass": "agent-icon-eta",
+      "faIconClass": "fas fa-vial",
+      "techTags": [],
+      "summary": "정식 등록특허 제10-2979038호(2026.06 등록)와 7,000+ URL 다국어 자동 진단 실증을 기반으로, 확정된 회귀 테스트 반복 실행 시 추가 LLM 과금 0원, 3개 AI 모델 다수결 교차 판정, Android·iOS 실기기 비전 AI 점검, URL 맞춤 품질 진단, 보안 키패드 어댑터까지 통합 제공합니다.",
+      "coreCapabilities": [
+        "정식 등록특허 제10-2979038호 · 7,000+ URL 다국어 실증",
+        "확정 회귀 추가 LLM 과금 0원 · 3개 AI 다수결 교차 판정",
+        "Android·iOS 실기기 비전 AI · 보안 키패드 · 버그 칸반 재검증"
+      ],
+      "vsLegacyTitle": "기존 수작업 QA 방식",
+      "vsLegacyPoints": [
+        "수백 개 국가·상품 페이지 중 시간 부족으로 대표 페이지 한두 곳만 수동 확인하고, 화면이 조금만 바뀌면 기존 스크립트가 깨집니다.",
+        "금융 보안 가상 키보드나 글로벌 쿠키 동의 팝업 앞에서 점검이 멈추며, 글자 겹침과 404 하위 링크를 눈으로 하나씩 찾아야 합니다.",
+        "검증 누락 요소가 정상으로 통과될 위험이 있으며, 결함을 발견할 때마다 화면을 캡처해 엑셀에 정리한 뒤 수정 후 전체 시나리오를 처음부터 재실행해야 합니다."
+      ],
+      "vsAgentTitle": "SyncETA 도입 후",
+      "vsAgentPoints": [
+        "정식 등록특허 제10-2979038호 기술로 대표·표본 URL을 넘어 7,000+ URL 다국어 사이트를 폭넓게 점검하며, 확정된 회귀 테스트 반복 실행 시 추가 LLM 토큰 과금 없이 동작합니다.",
+        "3개 AI 모델 다수결 교차 판정으로 오탐을 줄이고, 판단이 불확실한 화면은 스크린샷과 함께 [확인 필요]로 분리해 사람이 빠르게 최종 확인합니다.",
+        "웹(보안 키패드 어댑터·쿠키 배너 자동 통과·URL 맞춤 품질 진단)은 물론 Android·iOS 실기기 비전 AI 점검과 버그 칸반 [지금 확인] 즉시 재검증까지 한곳에서 처리합니다."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "정식 등록특허 기반 동작 레코더 · 보안 키패드 어댑터",
+          "description": "정식 등록특허 제10-2979038호 기반 클릭·입력 녹화와 재사용 블록을 제공하며, 금융 보안 가상 키패드 어댑터, 글로벌 쿠키 배너 자동 닫기, 민감 개인정보 마스킹을 지원합니다."
+        },
+        {
+          "badgeNo": "02",
+          "title": "확정 회귀 추가 LLM 과금 0원 & 3개 AI 다수결 교차 판정",
+          "description": "최초 탐색·자가 치유 후 확정된 회귀 테스트는 결정론적 스크립트로 반복 실행되어 추가 LLM 토큰 과금이 발생하지 않으며, 시각 판정은 3개 AI 모델 다수결 교차 검증으로 신뢰도를 높입니다."
+        },
+        {
+          "badgeNo": "03",
+          "title": "Android · iOS 실기기 비전 AI 자동 점검",
+          "description": "에뮬레이터뿐 아니라 실제 Android·iOS 단말기 화면을 비전 AI로 직접 인식·제어해 모바일 앱의 로그인·결제·화면 전환 흐름을 코드 없이 점검합니다."
+        },
+        {
+          "badgeNo": "04",
+          "title": "7,000+ URL 다국어 실증 · URL 맞춤 품질 진단",
+          "description": "시나리오 없이도 주소 입력만으로 하위 링크 404, 의미 불일치, 글자 겹침, 빈 영역, 미디어 재생 오류를 전수 진단하며 글로벌 대규모 다국어 사이트에서 검증되었습니다."
+        },
+        {
+          "badgeNo": "05",
+          "title": "버그 칸반 보드 및 [지금 확인] 원클릭 재검증",
+          "description": "결함 스크린샷과 녹화 영상이 첨부된 티켓을 자동 생성해 중복 발권을 막고, 조치 완료 후 [지금 확인] 버튼으로 해당 결함만 즉시 재검증합니다."
+        },
+        {
+          "badgeNo": "06",
+          "title": "명시적 [확인 필요] 분리 및 CI/CD 정기 스케줄러",
+          "description": "확실히 검증된 항목만 정상으로 기록하고 모호한 화면은 [확인 필요]로 분리하며, 야간·배포 직후 정기 자동 실행과 Jira·Jenkins·GitHub Actions·Slack 연동을 지원합니다."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "점검 시나리오 준비",
+          "description": "브라우저 클릭 동작을 녹화하거나 기존 엑셀 시험표·한 줄 문장으로 점검을 구성하고, 표본 주소 사전 검증으로 오류를 미리 막습니다."
+        },
+        {
+          "stepNo": 2,
+          "title": "자동 실행 및 화면 판정",
+          "description": "실제 브라우저로 하위 링크와 글자 겹침·화면 깨짐을 전수 검사하고, UI가 변경되어도 대상 UI 요소를 자동 탐지해 정상·결함·[확인 필요]로 분류합니다."
+        },
+        {
+          "stepNo": 3,
+          "title": "결함 티켓 관리 및 즉시 재검증",
+          "description": "실패 시점의 녹화 영상·한국어 원인 요약·결함 스크린샷이 포함된 버그 칸반 티켓을 관리하고, 조치 완료 후 [지금 확인] 버튼으로 즉시 재검증합니다."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "개발자가 아닌 QA 담당자나 서비스 운영자도 바로 쓸 수 있나요?",
+          "answer": "네. 브라우저에서 수행한 클릭 동작을 그대로 녹화하거나, 기존 엑셀 시험표 업로드 및 '전체 하위 링크 오류 점검', '화면 레이아웃 깨짐 진단' 같은 자연어 한 줄 입력만으로 자동 점검을 실행할 수 있습니다."
+        },
+        {
+          "question": "금융 보안 가상 키패드나 해외 사이트 쿠키 동의 팝업이 떠도 동작하나요?",
+          "answer": "네. 보안 가상 키패드 자동 인식 입력과 글로벌 쿠키 동의 배너 자동 닫기를 기본 지원하며, 주민번호·전화번호 같은 민감 개인정보는 자동으로 마스킹 처리합니다."
+        },
+        {
+          "question": "도입 전 실제 효과는 어떤 방식으로 검증할 수 있나요?",
+          "answer": "대표·표본 URL 다중 점검, 시나리오 없는 링크·겹침 검출, 보안 키패드·쿠키 통과, 영상·스크린샷 포함 티켓 발권, [지금 확인] 원클릭 재검증은 도입 즉시 확인 가능합니다. 시간 절감률과 사전 결함 검출 수는 운영 사이트 1곳에 2~4주 시범 적용해 실제 지표로 함께 측정합니다."
+        },
+        {
+          "question": "이미 운영 중인 웹사이트나 사내 폐쇄망 시스템에도 적용되나요?",
+          "answer": "네. 기존 웹사이트 코드를 고칠 필요 없이 주소만 등록하면 바로 점검할 수 있으며, 데스크톱 앱 로컬 실행이나 사내 온프레미스 서버 설치로 외부 접속이 차단된 내부망·VPN 시스템도 안전하게 점검합니다."
+        },
+        {
+          "question": "이미 쓰고 있는 Jira, Jenkins, GitHub Actions, Slack과 연결되나요?",
+          "answer": "네. 자체 버그 칸반 보드 외에 Jira 이슈 연동, Jenkins·GitHub Actions 배포 파이프라인 연동, Slack·이메일 결과 통지를 모두 지원합니다."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "웹 관제 콘솔 관리자",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "통합 테스트 대시보드, 변경 요소 보정 이력, 화면 진단 리포트를 모두 확인할 수 있습니다."
+        },
+        {
+          "roleTitle": "품질 점검 담당자",
+          "accountId": "qalead",
+          "demoAccessCode": "123456",
+          "scopeSummary": "시나리오 실행 이력과 결함 확인 중심으로 체험할 수 있습니다."
+        },
+        {
+          "roleTitle": "데스크톱 앱 연동 계정",
+          "accountId": "admin@empasy.com",
+          "demoAccessCode": "123456",
+          "scopeSummary": "SyncETA PC 앱을 설치한 뒤 로그인해 시나리오와 리포트를 연동할 때 사용합니다."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "eta-download",
+          "label": "SyncETA 데스크톱 앱 다운로드",
+          "badgeText": "empasy.io/ko/download_eta.html",
+          "cloudUrl": "https://empasy.io/ko/download_eta.html",
+          "buttonLabel": "다운로드 페이지 열기",
+          "isPrimary": true,
+          "isDownload": true
+        },
+        {
+          "id": "eta-proposal",
+          "label": "SyncETA 제품소개서 PDF",
+          "badgeText": "SyncETA_Proposal.pdf",
+          "cloudUrl": "https://empasy.io/downloads/proposals/SyncETA_Proposal.pdf",
+          "buttonLabel": "소개서 PDF 열기",
+          "isPrimary": false,
+          "isDownload": true
+        },
+        {
+          "id": "eta-admin",
+          "label": "통합 웹 관제 콘솔 (라이브 데모)",
+          "badgeText": "eta-admin.empasy.io",
+          "cloudUrl": "https://eta-admin.empasy.io",
+          "buttonLabel": "웹 콘솔 체험",
+          "isPrimary": false,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-llm",
+      "name": "SyncLLM",
+      "subtitle": "AI 중개수수료 0% · 가역 개인정보 원문 복원 · 2026 AI 기본법 감사 게이트웨이",
+      "englishRoleBadge": "SyncVerse 제품군 핵심 솔루션 · 사내 AI 비용 및 보안 관리",
+      "category": "flagship",
+      "tierBadge": "핵심 솔루션",
+      "subdomain": "llm.empasy.io",
+      "repoPath": "sync-llm",
+      "canonicalApiPrefix": "/api/v1/llm",
+      "docUrl": "https://doc.empasy.com/syncllm/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncLLM_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-llm",
+      "faIconClass": "fas fa-microchip",
+      "techTags": [],
+      "summary": "AI 모델 호출에 별도 중개수수료 0%(원가 직결)를 유지하면서, 전송 전 가역 개인정보 치환 및 응답 시 원문 복원, 부서별 원화 예산 상한 차단, CPU 경량 보안 필터(GPU 0원)·AI 모의해킹, 2026 AI 기본법 무결성 감사 원장까지 한 곳에서 통제합니다.",
+      "coreCapabilities": [
+        "AI 중개수수료 0% · 부서별 원화 예산 상한 차단",
+        "가역 개인정보 치환·응답 원문 복원 & CPU 보안 필터(GPU 0원)",
+        "2026 AI 기본법 무결성 감사 원장 & AI 모의해킹 점검"
+      ],
+      "vsLegacyTitle": "기존 개별 AI 연동 방식",
+      "vsLegacyPoints": [
+        "부서나 서비스마다 AI 이용 계정을 개별 발급해 전체 비용 현황과 사용 내역을 파악하기 어렵습니다.",
+        "직원이 질문 내용에 고객 연락처나 주민번호 같은 민감정보를 입력해도 그대로 외부로 전송될 위험이 있습니다.",
+        "특정 AI 서비스에 장애가 나면 연결된 사내 업무가 함께 멈춥니다."
+      ],
+      "vsAgentTitle": "SyncLLM 도입 후",
+      "vsAgentPoints": [
+        "OpenAI·Claude·Gemini 및 사내 로컬 AI를 중개수수료 0%(원가 직결) 단일 창구로 연결하고, 부서별 원화 예산 상한 도달 시 알림 또는 자동 차단을 적용합니다.",
+        "전송 전 민감정보를 가역 토큰으로 치환하고 응답 수신 시 원문으로 안전하게 복원해 실무 편의성과 정보보호를 동시에 확보합니다.",
+        "추가 GPU 없이 CPU에서 동작하는 경량 보안 필터(GPU 0원), 자체 AI 모의해킹 점검, 2026 AI 기본법 대응 무결성 감사 원장을 기본 제공합니다."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "AI 중개수수료 0% · 원화 예산 상한 차단 · 캐시 절감",
+          "description": "별도 토큰 마크업 없이 AI 공급사 원가 그대로 직결하며, 유사 질의 캐시 재사용과 부서·서비스별 원화 예산 상한 차단으로 AI 비용 급증을 방지합니다."
+        },
+        {
+          "badgeNo": "02",
+          "title": "가역 개인정보 원문 복원 & CPU 경량 보안 필터(GPU 0원)",
+          "description": "주민번호·연락처·계좌번호를 외부 전송 전 치환하고 응답 시 사내에서 원문 복원하며, 별도 GPU 증설 없이 CPU 경량 보안 필터로 프롬프트 인젝션과 유출을 점검합니다."
+        },
+        {
+          "badgeNo": "03",
+          "title": "2026 AI 기본법 무결성 감사 원장 & AI 모의해킹 · 자동 우회",
+          "description": "2026 AI 기본법 준수를 위한 위변조 방지 호출 감사 원장과 자체 AI 모의해킹 진단, 장애 시 예비 모델 자동 전환을 지원합니다."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "사용 중인 AI 서비스 연결",
+          "description": "상용 AI 이용 계정 또는 사내 전용 서버 AI를 관리 콘솔에 등록합니다."
+        },
+        {
+          "stepNo": 2,
+          "title": "예산 한도 및 개인정보 규칙 설정",
+          "description": "부서별 월간 한도, 예비 모델 우선순위, 마스킹 처리할 민감정보 항목을 지정합니다."
+        },
+        {
+          "stepNo": 3,
+          "title": "사용량·절감 현황 모니터링",
+          "description": "대시보드에서 모델별 사용량 추이, 유사 질의 캐시 재사용 현황, 개인정보 마스킹 처리 내역을 수시로 점검합니다."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "SyncLLM을 경유하면 AI API 사용료에 별도 중개수수료가 붙나요?",
+          "answer": "아니요. AI 중개수수료는 0%입니다. 고객사가 보유한 AI 공급사 API 키나 사내 로컬 LLM을 원가 그대로 연결해 사용하며, 유사 질의 캐시와 부서별 원화 예산 상한으로 오히려 총비용을 절감할 수 있습니다."
+        },
+        {
+          "question": "민감정보를 마스킹하면 AI 답변이 깨지거나 다시 수작업으로 복구해야 하나요?",
+          "answer": "아니요. SyncLLM은 가역 개인정보 치환 방식을 지원해 외부 모델에는 비식별 토큰만 전송하고, 응답이 사내로 돌아올 때 권한이 확인된 사용자에게 원래 문맥 그대로 복원해 보여 줍니다."
+        },
+        {
+          "question": "2026 AI 기본법 감사 대응이나 별도 GPU 서버가 필요한가요?",
+          "answer": "전송·차단·승인 전 과정을 무결성 감사 원장으로 자동 기록해 2026 AI 기본법 감사에 대응할 수 있으며, 보안 필터는 CPU 경량 모델로 동작하므로 추가 GPU 투자(GPU 0원) 없이 바로 도입할 수 있습니다."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "AI 통합 관리자",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "비용 대시보드, AI 서비스 연결, 예산 한도, 개인정보 마스킹 이력 전체 기능을 확인합니다."
+        },
+        {
+          "roleTitle": "AI 운영 매니저",
+          "accountId": "emp_manager",
+          "demoAccessCode": "123456",
+          "scopeSummary": "일상 사용량 추이 확인 및 사용 이력 조회 중심으로 체험합니다."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "llm-admin",
+          "label": "사내 AI 통합 관리 콘솔",
+          "badgeText": "llm-admin.empasy.io",
+          "cloudUrl": "https://llm-admin.empasy.io",
+          "buttonLabel": "관리 콘솔 열기",
+          "isPrimary": true,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-apim",
+      "name": "SyncAPIM",
+      "subtitle": "코드 수정 0줄 · 서버 통신 지도 시각화 · 오탐 사전검증 무중단 가상 패치",
+      "englishRoleBadge": "SyncVerse 제품군 핵심 솔루션 · 외부 연동 현황 파악 및 보안 관리",
+      "category": "flagship",
+      "tierBadge": "핵심 솔루션",
+      "subdomain": "apim.empasy.io",
+      "repoPath": "sync-apim",
+      "canonicalApiPrefix": "/api/v1/apim",
+      "docUrl": "https://doc.empasy.com/syncapim/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncAPIM_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-apim",
+      "faIconClass": "fas fa-shield-alt",
+      "techTags": [],
+      "summary": "기존 서비스 코드나 인증서를 한 줄도 고치지 않고(eBPF·프록시 선택) 보안 구역별 서버 간 통신 지도를 자동 시각화하며, 정상 트래픽 오탐 사전검증을 통과한 무중단 가상 패치와 CPU 경량 AI 이상 탐지(GPU 0원), 개발자 포털을 함께 제공합니다.",
+      "coreCapabilities": [
+        "코드·인증서 수정 0줄(eBPF·프록시) & 서버 간 통신 지도 시각화",
+        "정상 트래픽 오탐 사전검증 후 무중단 가상 패치",
+        "CPU 경량 AI 이상 탐지(GPU 0원) & 사내·파트너 개발자 포털"
+      ],
+      "vsLegacyTitle": "기존 외부 연동 관리 방식",
+      "vsLegacyPoints": [
+        "개발 과정에서 임시로 열었거나 문서화가 빠진 숨은 연동 구간이 방치되어 보안 사각지대가 생깁니다.",
+        "문서에 적혀 있지 않은 고객 정보 항목이 응답에 포함되어 나가도 바로 알아차리기 어렵습니다.",
+        "공격 시도가 발생했을 때 어떤 요청이 들어왔는지 기록을 뒤져 파악하는 데 시간이 오래 걸립니다."
+      ],
+      "vsAgentTitle": "SyncAPIM 도입 후",
+      "vsAgentPoints": [
+        "코드나 TLS 인증서 수정 없이(eBPF·프록시 선택) 실제 트래픽에서 미관리 숨은 API와 보안 구역별 서버 간 통신 지도(네트워크 그래프)를 자동 시각화합니다.",
+        "새 차단 규칙이나 가상 패치를 적용하기 전 실제 정상 트래픽으로 오탐 여부를 사전 검증해 서비스 중단 위험 없이 무중단으로 방어합니다.",
+        "별도 GPU 없이 동작하는 CPU 경량 AI 이상 탐지(GPU 0원)와 API 문서·키 발급용 개발자 포털까지 통합 제공합니다."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "코드 수정 0줄(eBPF·프록시) & 서버 간 통신 지도 시각화",
+          "description": "기존 앱 코드·인증서 변경 없이 통신 흐름을 수집해 문서에서 누락된 숨은 API를 찾고, 보안 구역별 서버 간 호출 관계를 네트워크 지도로 한눈에 시각화합니다."
+        },
+        {
+          "badgeNo": "02",
+          "title": "오탐 사전검증 무중단 가상 패치 & 민감정보 응답 점검",
+          "description": "실제 정상 트래픽을 대상으로 오탐 여부를 미리 검증한 뒤 무중단 가상 패치를 적용하며, 규격에 없는 개인정보·민감 필드 노출을 탐지합니다."
+        },
+        {
+          "badgeNo": "03",
+          "title": "CPU 경량 AI 이상 탐지(GPU 0원) & 개발자 포털",
+          "description": "고가의 GPU 서버 없이 CPU 경량 AI 모델로 비정상 호출과 공격 징후를 탐지하고, 사내·협력사 개발자를 위한 API 카탈로그·발급 포털을 제공합니다."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "외부 연동 통신 흐름 연결",
+          "description": "운영 중인 서비스 앞단이나 운영에 부담 없는 복사 점검 구간을 연결해 실제 외부 연동 현황을 수집합니다."
+        },
+        {
+          "stepNo": 2,
+          "title": "숨은 연동 구간 및 민감정보 진단",
+          "description": "문서에 누락된 미관리 연동 경로와 민감 데이터 포함 응답을 목록으로 분류해 우선순위를 보여 줍니다."
+        },
+        {
+          "stepNo": 3,
+          "title": "차단·마스킹 정책 적용 및 추적",
+          "description": "확인이 끝난 위협 패턴에 차단 규칙과 민감정보 마스킹 정책을 적용하고 이력을 기록합니다."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "이미 운영 중인 서비스 앞단에 연동하면 서비스 속도가 느려지지 않나요?",
+          "answer": "운영에 부담 없는 복사 점검 방식으로 먼저 현황을 파악한 뒤, 필요한 구간만 차단 모드로 전환할 수 있습니다."
+        },
+        {
+          "question": "기존 웹 보안 장비와 무엇이 다른가요?",
+          "answer": "기존 웹 보안 장비가 알려진 공격 차단에 집중한다면, SyncAPIM은 전체 연동 목록 자동 파악, 연동 규격 점검, 응답 내 민감정보 노출 확인까지 외부 연동 보안에 특화되어 있습니다. 상세 기술 규격은 개발자 기술 문서(doc.empasy.com/syncapim/)에서 확인하실 수 있습니다."
+        },
+        {
+          "question": "SyncWatch와 함께 쓰면 어떤 점이 좋나요?",
+          "answer": "SyncWatch가 새로 공개된 보안 취약점을 정리해 주면, SyncAPIM에서 해당 위협에 대응하는 점검·차단 규칙을 더 빠르게 반영할 수 있습니다."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "연동 보안 관리자",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "전체 연동 목록, 연동 규격 점검, 탐지 이벤트 및 차단 정책 전체 기능을 체험합니다."
+        },
+        {
+          "roleTitle": "보안 관제 담당자",
+          "accountId": "secops",
+          "demoAccessCode": "123456",
+          "scopeSummary": "실시간 위협 탐지 이벤트 조회 및 대응 화면 중심으로 체험합니다."
+        },
+        {
+          "roleTitle": "연동 설계 담당자",
+          "accountId": "apidev",
+          "demoAccessCode": "123456",
+          "scopeSummary": "전체 연동 목록과 연동 규격 불일치 점검 화면 중심으로 확인합니다."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "apim-admin",
+          "label": "외부 연동 보안 콘솔",
+          "badgeText": "apim-admin.empasy.io",
+          "cloudUrl": "https://apim-admin.empasy.io",
+          "buttonLabel": "관리 콘솔 열기",
+          "isPrimary": true,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-boot",
+      "name": "SyncBoot",
+      "subtitle": "50여 종+ 한국형 SI 실무 키트 · 재배포 0회 권한·암호화 · 경영 데이터 포털",
+      "englishRoleBadge": "SyncVerse 제품군 핵심 솔루션 · 한국형 표준 백오피스 & AI 운영 코어",
+      "category": "flagship",
+      "tierBadge": "핵심 솔루션",
+      "subdomain": "boot.empasy.io",
+      "repoPath": "sync-boot",
+      "canonicalApiPrefix": "/api/v1/boot",
+      "docUrl": "https://doc.empasy.com/syncboot/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncBoot_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-boot",
+      "faIconClass": "fas fa-server",
+      "techTags": [],
+      "summary": "50여 종 이상의 한국형 SI 실무 키트를 기본 탑재하고, 재배포 0회 메뉴·버튼 권한 및 개인정보 암호화 설정, 부서별 행(Row) 단위 데이터 격리, 18종+ 자연어 경영 데이터 포털과 AI 시스템 운영 도우미를 제공하는 엔터프라이즈 공통 기반입니다.",
+      "coreCapabilities": [
+        "50여 종+ 한국형 SI 실무 키트 & 재배포 0회 권한·암호화 설정",
+        "부서별 행(Row) 단위 데이터 격리 & 감사 이력 추적",
+        "자연어 경영 데이터 포털(18종+) & AI 시스템 운영 도우미"
+      ],
+      "vsLegacyTitle": "기존 사내 시스템 구축 방식",
+      "vsLegacyPoints": [
+        "프로젝트를 시작할 때마다 로그인, 부서 트리, 역할별 메뉴 권한, 작업 이력 기록을 매번 새로 개발합니다.",
+        "메뉴를 추가하거나 권한을 바꿀 때마다 매번 개발 수정과 재반영을 거쳐야 합니다.",
+        "부서마다 화면 스타일과 사용 방식이 달라 운영자 교육과 유지보수 비용이 커집니다."
+      ],
+      "vsAgentTitle": "SyncBoot 도입 후",
+      "vsAgentPoints": [
+        "조직도, 한국형 전자결재, 공통코드, 알림, 리포트 등 50여 종+ 한국형 SI 실무 키트가 기본 탑재되어 공통 기능 반복 개발을 크게 줄입니다.",
+        "메뉴·버튼 권한 변경이나 민감 컬럼 암호화 정책을 코드 수정·재배포 없이(재배포 0회) 관리 화면에서 즉시 적용하며, 부서별 행(Row) 단위 데이터 격리를 기본 지원합니다.",
+        "18종+ 경영·운영 지표를 자연어로 조회하는 경영 데이터 포털과 설정·장애 점검을 돕는 AI 시스템 운영 도우미를 함께 제공합니다."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "50여 종+ 한국형 SI 실무 키트 & 재배포 0회 권한·암호화",
+          "description": "전자결재·조직도·결재선·엑셀 대량 입출력 등 한국 기업 실무 키트를 바로 쓰며, 메뉴·버튼 권한과 개인정보 암호화 설정을 재배포 없이 즉시 반영합니다."
+        },
+        {
+          "badgeNo": "02",
+          "title": "부서별 행(Row) 단위 데이터 격리 & 관리자 감사 이력",
+          "description": "동일 화면이라도 로그인한 사용자의 소속 부서·직책에 따라 조회 가능한 데이터 행(Row)을 자동 격리하고, 모든 조회·변경 이력을 감사 로그로 보관합니다."
+        },
+        {
+          "badgeNo": "03",
+          "title": "자연어 경영 데이터 포털(18종+) & AI 운영 도우미",
+          "description": "18종 이상 주요 경영·시스템 지표를 자연어 질의로 즉시 확인하는 포털과 권한 설정·배치 점검·이상 징후 확인을 돕는 AI 시스템 운영 도우미를 제공합니다."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "조직·역할 구조 등록",
+          "description": "회사의 부서 체계와 직무별 역할을 등록하고 기본 메뉴 구성을 설정합니다."
+        },
+        {
+          "stepNo": 2,
+          "title": "업무 화면 및 결재선 연결",
+          "description": "필요한 사내 업무 화면과 전자결재 양식을 표준 화면 틀에 맞춰 배치합니다."
+        },
+        {
+          "stepNo": 3,
+          "title": "권한 운영 및 이력 점검",
+          "description": "인사 이동이나 조직 개편 시 관리자 화면에서 권한을 즉시 조정하고 변경 기록을 관리합니다."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "이미 사용 중인 기존 사내 계정이나 인사 시스템과 연동할 수 있나요?",
+          "answer": "네. 기존 그룹웨어나 사내 인증 체계, 인사 조직도 데이터를 연동해 중복 계정 관리 없이 사용할 수 있도록 구축을 지원합니다."
+        },
+        {
+          "question": "SyncBoot를 도입하면 추후 다른 엠파시 모듈을 연동하기 쉬운가요?",
+          "answer": "네. 엠파시의 다른 업무 모듈들이 같은 기반과 권한 구조를 공유하므로, 필요한 기능이 생길 때 별도 로그인이나 화면 이질감 없이 연동·확장할 수 있습니다."
+        },
+        {
+          "question": "우리 회사만의 특수한 업무 화면도 추가 개발할 수 있나요?",
+          "answer": "네, 가능합니다. SyncBoot는 고정된 패키지가 아니라 표준 업무 시스템 기반이므로 고객사 고유 업무 화면을 자유롭게 추가·확장할 수 있습니다."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "총괄 관리자",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "사용자·부서·권한 설정, 전자결재, 리포트, 작업 이력까지 전체 기능을 체험합니다."
+        },
+        {
+          "roleTitle": "운영 매니저",
+          "accountId": "emp_manager",
+          "demoAccessCode": "123456",
+          "scopeSummary": "일반 운영 부서 관리자 권한으로 제한된 메뉴 구성을 확인할 수 있습니다."
+        },
+        {
+          "roleTitle": "보안 감사 담당자",
+          "accountId": "emp_auditor",
+          "demoAccessCode": "123456",
+          "scopeSummary": "작업 이력 및 보안 감사 조회 화면 중심으로 체험합니다."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "boot-admin",
+          "label": "사내 관리 시스템 콘솔",
+          "badgeText": "boot-admin.empasy.io",
+          "cloudUrl": "https://boot-admin.empasy.io",
+          "buttonLabel": "관리 콘솔 열기",
+          "isPrimary": true,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-cms",
+      "name": "SyncCMS",
+      "subtitle": "노코드 비주얼 빌더 · AI 팩트체크 · 자동 A/B · SEO/GEO 사전 진단 플랫폼",
+      "englishRoleBadge": "SyncVerse 제품군 핵심 솔루션 · 웹사이트 및 다국어 콘텐츠 관리",
+      "category": "flagship",
+      "tierBadge": "핵심 솔루션",
+      "subdomain": "cms.empasy.io",
+      "repoPath": "sync-cms",
+      "canonicalApiPrefix": "/api/v1/cms",
+      "docUrl": "https://doc.empasy.com/synccms/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncCMS_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-cms",
+      "faIconClass": "fas fa-layer-group",
+      "techTags": [],
+      "summary": "노코드 비주얼 페이지 빌더와 AI 위젯으로 페이지를 빠르게 구성하고, 문장별 AI 팩트체크, 자동 A/B 문구 실험, 검색(SEO)·AI 답변 인용(GEO) 사전 진단, 문단 비교(Diff) 승인·즉시 원복, 사내 용어집 기반 한·영·일 다국어 번역까지 한곳에서 운영합니다.",
+      "coreCapabilities": [
+        "노코드 비주얼 페이지 빌더 · AI 위젯 & 자동 A/B 문구 실험",
+        "문장별 AI 팩트체크 & SEO·GEO(AI 답변 인용) 사전 진단",
+        "문단 비교(Diff) 승인·즉시 원복 & 사내 용어집 한·영·일 번역"
+      ],
+      "vsLegacyTitle": "기존 웹사이트 운영 방식",
+      "vsLegacyPoints": [
+        "브랜드나 국가별 사이트가 따로 구축되어 있어 문구 하나를 고치려면 여러 곳을 각각 수정해야 합니다.",
+        "원고 검토와 게시 승인이 이메일·메신저로 오가며 최종 버전이 헷갈리기 쉽습니다.",
+        "검색 노출 설정이나 이미지 설명 누락 여부를 게시 전에 체계적으로 점검하기 어렵습니다."
+      ],
+      "vsAgentTitle": "SyncCMS 도입 후",
+      "vsAgentPoints": [
+        "노코드 비주얼 페이지 빌더와 AI 위젯으로 개발자 의존 없이 페이지를 제작·편집하고, 자동 A/B 문구 실험으로 전환 효과를 검증합니다.",
+        "게시 전 문장별 AI 팩트체크와 검색엔진(SEO)·생성형 AI 답변 인용(GEO)·웹 접근성 사전 진단을 수행해 오류와 노출 누락을 줄입니다.",
+        "문단 비교(Diff) 기반 다단계 승인·즉시 원복과 사내 용어집을 반영한 한·영·일 다국어 번역 초안으로 멀티사이트를 일관되게 운영합니다."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "노코드 비주얼 페이지 빌더 · AI 위젯 & 자동 A/B 실험",
+          "description": "드래그 앤 드롭 비주얼 빌더와 AI 위젯으로 랜딩·공지 페이지를 손쉽게 구성하고, 헤드라인·CTA 문구의 자동 A/B 실험으로 성과를 비교합니다."
+        },
+        {
+          "badgeNo": "02",
+          "title": "문장별 AI 팩트체크 & SEO · GEO 사전 진단",
+          "description": "원고 내 사실관계·수치를 문장 단위로 교차 점검하고, 전통 검색(SEO)과 생성형 AI 답변 인용(GEO)·접근성·민감정보를 게시 전 자동 진단합니다."
+        },
+        {
+          "badgeNo": "03",
+          "title": "문단 비교(Diff) 승인 · 즉시 원복 & 한·영·일 용어집 번역",
+          "description": "수정 전후 문단을 나란히 비교(Diff)해 승인하고 문제 시 원클릭으로 원복하며, 사내 용어집 기준에 맞춘 한·영·일 다국어 번역을 일괄 관리합니다."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "원고 작성 및 초안 정리",
+          "description": "에디터에서 공지·블로그·소개 페이지를 작성하고 필요한 이미지와 검색 요약 정보를 채웁니다."
+        },
+        {
+          "stepNo": 2,
+          "title": "품질 점검 및 다국어 번역",
+          "description": "검색 노출·접근성 체크와 브랜드 용어집 기반 다국어 초안을 확인합니다."
+        },
+        {
+          "stepNo": 3,
+          "title": "담당자 승인 후 게시",
+          "description": "승인이 완료되면 즉시 또는 예약한 시간에 웹사이트에 반영되며, 이전 버전으로 복구할 수 있습니다."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "여러 개의 브랜드 홈페이지나 해외 법인 사이트를 한 번에 관리할 수 있나요?",
+          "answer": "네. 하나의 관리 콘솔 안에서 사이트별 메뉴·권한·다국어 버전을 분리해 운영할 수 있습니다."
+        },
+        {
+          "question": "자동 번역된 문구를 사람이 직접 다듬고 발행할 수 있나요?",
+          "answer": "네. AI 번역 초안을 확인한 뒤 담당자가 문구를 수정하고 승인해야 실제 사이트에 게시되도록 운영합니다."
+        },
+        {
+          "question": "기존 디자인을 유지하면서 콘텐츠 관리 기능만 연결할 수 있나요?",
+          "answer": "네. 기존 웹사이트 디자인은 유지하면서 콘텐츠 등록·발행·다국어 관리 기능만 연동하는 방식도 가능합니다."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "콘텐츠 총괄 관리자",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "사이트 관리, 원고 발행 승인, 품질 점검, 다국어 설정 전체 권한을 체험합니다."
+        },
+        {
+          "roleTitle": "편집·발행 담당자",
+          "accountId": "editor",
+          "demoAccessCode": "123456",
+          "scopeSummary": "원고 검토 및 최종 게시 승인 흐름을 확인합니다."
+        },
+        {
+          "roleTitle": "콘텐츠 작성자",
+          "accountId": "writer",
+          "demoAccessCode": "123456",
+          "scopeSummary": "초안 작성 후 검수 요청을 올리는 작성자 화면을 체험합니다."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "cms-admin",
+          "label": "콘텐츠 관리 콘솔",
+          "badgeText": "cms-admin.empasy.io",
+          "cloudUrl": "https://cms-admin.empasy.io",
+          "buttonLabel": "관리 콘솔 열기",
+          "isPrimary": true,
+          "isDownload": false
+        },
+        {
+          "id": "cms-app",
+          "label": "발행 웹사이트 보기",
+          "badgeText": "cms-app.empasy.io",
+          "cloudUrl": "https://cms-app.empasy.io",
+          "buttonLabel": "웹사이트 열기",
+          "isPrimary": false,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-insight",
+      "name": "SyncInsight",
+      "subtitle": "원본 비복제 한글(HWPX)·PDF·DB 교차 분석 & 근거 투명 공개 AI 플랫폼",
+      "englishRoleBadge": "SyncVerse 제품군 데이터·AI 모듈 · SyncVerse 통합 데이터 분석",
+      "category": "data-ai",
+      "tierBadge": "확장 모듈",
+      "integrationBadge": "SyncVerse 통합",
+      "subdomain": "insight.empasy.io",
+      "repoPath": "sync-insight",
+      "canonicalApiPrefix": "/api/v1/insight",
+      "docUrl": "https://doc.empasy.com/syncinsight/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncInsight_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-insight",
+      "faIconClass": "fas fa-chart-line",
+      "techTags": [],
+      "summary": "원본 데이터를 외부로 복제하지 않고 한글(HWPX)·PDF 문서와 대용량 CSV·Parquet·사내 DB를 교차 분석하며, 생성된 SQL과 출처를 투명하게 공개하고 읽기 전용 사전 검증·부서 ACL 격리·1문장 맞춤 분석 비서·이상 지표 감시를 제공합니다.",
+      "coreCapabilities": [
+        "원본 비복제 한글(HWPX)·PDF · 대용량 CSV/Parquet · DB 교차 분석",
+        "생성 SQL·출처 투명 공개 & 읽기 전용 검증·부서 ACL 격리",
+        "1문장 맞춤 분석 비서 & 이상 지표 자동 감시·요약 보고서"
+      ],
+      "vsLegacyTitle": "기존 데이터 확인 방식",
+      "vsLegacyPoints": [
+        "정해진 대시보드에 없는 조건을 보려면 개발팀이나 데이터 팀에 추출을 요청하고 며칠을 기다려야 합니다.",
+        "전문 검색식을 쓰기 어려워 실무자가 엑셀로 수작업 병합을 반복하게 됩니다.",
+        "지표가 어떤 업무 데이터에서 어떻게 계산된 숫자인지 출처를 확인하기 어렵습니다."
+      ],
+      "vsAgentTitle": "SyncInsight 도입 후",
+      "vsAgentPoints": [
+        "사내 데이터를 외부에 복제하지 않고 한글(HWPX)·PDF 문서와 대용량 CSV·Parquet 파일, 운영 DB를 자연어 한 줄로 교차 분석합니다.",
+        "읽기 전용 사전 검증과 부서 ACL 권한 격리로 데이터 변경·권한 초과 조회를 차단하고, 생성된 SQL과 원본 출처를 투명하게 공개합니다.",
+        "1문장으로 부서 맞춤 분석 비서를 구성하고, 매출·운영 지표의 이상 변동을 자동 감시해 원인 요약 보고서 초안을 제공합니다."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "원본 비복제 한글(HWPX)·PDF · 대용량 파일 · DB 교차 분석",
+          "description": "공공·기업 현장의 한글(HWPX)·PDF 보고서와 대용량 CSV·Parquet, 사내 관계형 DB를 원본 복제 없이 연결해 자연어로 통합 질의합니다."
+        },
+        {
+          "badgeNo": "02",
+          "title": "생성 SQL·출처 투명 공개 & 읽기 전용·부서 ACL 격리",
+          "description": "모든 차트·집계와 함께 실제 실행된 SQL과 데이터 출처를 공개하며, 읽기 전용 사전 검증과 부서별 ACL로 민감 데이터 접근을 통제합니다."
+        },
+        {
+          "badgeNo": "03",
+          "title": "1문장 맞춤 분석 비서 & 이상 지표 자동 감시",
+          "description": "자연어 1문장으로 업무별 전용 분석 비서를 만들고, 주요 KPI의 급등락을 자동 감시해 원인 요약 리포트를 즉시 받아봅니다."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "읽기 전용 데이터 연결",
+          "description": "사내 운영 데이터나 분석용 데이터를 읽기 전용 권한으로 안전하게 연결합니다."
+        },
+        {
+          "stepNo": 2,
+          "title": "일상 언어로 질문 입력",
+          "description": "궁금한 매출·주문·운영 지표를 한국어로 입력하거나 추천 질문을 선택합니다."
+        },
+        {
+          "stepNo": 3,
+          "title": "차트·근거 확인 및 공유",
+          "description": "자동 생성된 표와 차트, 조회 근거를 확인하고 보고서나 회의 자료로 활용합니다."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "잘못된 질문으로 사내 운영 데이터가 수정되거나 지워질 위험은 없나요?",
+          "answer": "읽기 전용 조회만 실행되도록 제한되어 있으며, 데이터를 변경하거나 삭제하는 명령은 실행 단계에서 차단됩니다."
+        },
+        {
+          "question": "AI가 계산한 숫자가 맞는지 어떻게 확인할 수 있나요?",
+          "answer": "차트와 함께 실제로 사내 업무 데이터에서 조회한 조건 원문과 원본 표 데이터를 그대로 보여 주어 담당자가 직접 검증할 수 있습니다."
+        },
+        {
+          "question": "사내 데이터가 외부 AI 서비스로 나가지 않게 운영할 수 있나요?",
+          "answer": "네. 사내망 구축 환경이나 SyncLLM의 민감정보 마스킹 기능과 결합해 외부 유출 위험 없이 운영할 수 있습니다."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "총괄 관리자 (공통)",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "SyncVerse 내 데이터 질문, 분석 보고서, 데이터 흐름, 연결 DB 설정 전체 메뉴를 체험합니다."
+        },
+        {
+          "roleTitle": "데이터 분석·기획 담당자",
+          "accountId": "sync_planner",
+          "demoAccessCode": "123456",
+          "scopeSummary": "DB 연결 설정을 제외한 대화형 데이터 조회, 요약 리포트, 데이터 출처 지도를 체험할 수 있습니다."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "insight-workbench",
+          "label": "SyncVerse 통합 분석 콘솔",
+          "description": "SyncVerse 관리 콘솔 내 [데이터 분석] 메뉴에서 한국어 데이터 질문, 분석 보고서, 데이터 흐름, DB 연결을 통합 체험합니다.",
+          "badgeText": "verse-admin.empasy.io/analytics/nl2sql",
+          "cloudUrl": "https://verse-admin.empasy.io/analytics/nl2sql",
+          "buttonLabel": "분석 화면 열기",
+          "isPrimary": true,
+          "isDownload": false
+        },
+        {
+          "id": "insight-workspace-nl2sql",
+          "label": "SyncVerse 통합 워크스페이스 데이터 질문",
+          "description": "SyncVerse 통합 워크스페이스에서도 동일한 대화형 데이터 조회를 바로 실행할 수 있습니다.",
+          "badgeText": "verse-app.empasy.io/knowledge/nl2sql",
+          "cloudUrl": "https://verse-app.empasy.io/knowledge/nl2sql",
+          "buttonLabel": "워크스페이스 조회",
+          "isPrimary": false,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-crawl",
+      "name": "SyncCrawl",
+      "subtitle": "AI 1회 학습→저비용 고정 API 수집 · 자가 복구 · Web-to-RAG 플랫폼",
+      "englishRoleBadge": "SyncVerse 제품군 데이터·AI 모듈 · 웹 데이터 자동 수집",
+      "category": "data-ai",
+      "tierBadge": "확장 모듈",
+      "subdomain": "crawl.empasy.io",
+      "repoPath": "sync-crawl",
+      "canonicalApiPrefix": "/api/v1/crawl",
+      "docUrl": "https://doc.empasy.com/synccrawl/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncCrawl_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-crawl",
+      "faIconClass": "fas fa-spider",
+      "techTags": [],
+      "summary": "최초 1회만 AI로 페이지 구조를 학습한 뒤 저비용 고정 API·규칙으로 반복 수집해 AI 과금을 억제하고, 사이트 개편 시 샘플 검증을 통과한 자가 복구와 실패 브라우저 녹화 영상, 클린 마크다운 Web-to-RAG, 원격 인증 인계를 제공합니다.",
+      "coreCapabilities": [
+        "AI 1회 학습 → 저비용 고정 API 수집 (반복 AI 과금 0원)",
+        "샘플 검증 통과 자가 복구 & 실패 브라우저 녹화 영상",
+        "클린 마크다운 Web-to-RAG & 원격 인증 인계·준법 수집"
+      ],
+      "vsLegacyTitle": "기존 웹 데이터 수집 방식",
+      "vsLegacyPoints": [
+        "대상 사이트의 웹페이지 구성이나 메뉴 위치가 조금만 바뀌어도 수집이 멈추고 설정을 매번 다시 개발해야 합니다.",
+        "수집한 원문에 광고, 메뉴 문구, 중복 내용이 섞여 있어 분석 전 정리 작업이 오래 걸립니다.",
+        "수집 주기, 접근 속도 제한, 준수 규칙을 작업마다 따로 관리해 운영 실수가 생기기 쉽습니다."
+      ],
+      "vsAgentTitle": "SyncCrawl 도입 후",
+      "vsAgentPoints": [
+        "최초 1회 AI 구조 분석으로 수집 규칙을 생성한 뒤 반복 실행은 저비용 고정 API·파서로 동작해 대규모 정기 수집에서도 반복 AI 과금이 발생하지 않습니다.",
+        "사이트 구조가 바뀌면 AI가 복구 규칙을 제안해 샘플 검증을 통과한 경우에만 자동 전환하며, 실패 시 브라우저 녹화 영상으로 원인을 즉시 확인합니다.",
+        "광고·메뉴를 제거한 클린 마크다운(Web-to-RAG) 변환과 로그인 필요 구간 원격 인증 인계, 속도 제한·수집 허용 정책 준수를 기본 지원합니다."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "AI 1회 학습 → 저비용 고정 API 수집 (반복 AI 과금 0원)",
+          "description": "수집 대상 등록 시 AI가 1회만 구조를 학습해 결정론적 수집 파이프라인을 생성하므로, 매일·매시간 반복 수집 시 추가 LLM 과금 없이 안정적으로 운영합니다."
+        },
+        {
+          "badgeNo": "02",
+          "title": "샘플 검증 통과 자가 복구 & 실패 브라우저 녹화 영상",
+          "description": "대상 사이트 개편 시 자동 복구 규칙을 샘플 데이터로 먼저 검증한 뒤 적용하고, 예외 발생 시점의 실제 브라우저 화면 녹화 영상을 자동 보관합니다."
+        },
+        {
+          "badgeNo": "03",
+          "title": "클린 마크다운 Web-to-RAG & 원격 인증 인계",
+          "description": "불필요한 노이즈와 민감정보를 제거한 클린 마크다운으로 사내 AI 검색(RAG)에 즉시 적재하며, 2단계 인증 등이 필요한 구간은 담당자 원격 인증 인계를 지원합니다."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "수집 사이트와 항목 등록",
+          "description": "데이터를 모을 공개 웹사이트 주소와 필요한 항목(제목, 가격, 공고일 등), 수집 주기를 입력합니다."
+        },
+        {
+          "stepNo": 2,
+          "title": "자동 수집 및 내용 정리",
+          "description": "정해진 주기에 맞춰 데이터를 가져오고 광고 제거와 형식 통일 작업을 수행합니다."
+        },
+        {
+          "stepNo": 3,
+          "title": "정리된 데이터 조회 및 활용",
+          "description": "저장된 결과를 화면에서 검색·다운로드하거나 사내 분석·검색 시스템으로 연결합니다."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "대상 사이트의 수집 허용 기준을 지키면서 수집할 수 있나요?",
+          "answer": "네. 웹사이트 수집 허용 기준 준수 여부와 초당 요청 속도 제한을 기본 안전 정책으로 설정해 운영할 수 있습니다."
+        },
+        {
+          "question": "수집한 데이터는 어떤 형식으로 받아볼 수 있나요?",
+          "answer": "엑셀·표 형태 파일과 정제된 본문 문서 형태로 저장되며, 사내 업무 데이터나 SyncInsight 분석 도구로 바로 연결할 수 있습니다."
+        },
+        {
+          "question": "화면이 실시간으로 바뀌는 최신 웹사이트도 수집되나요?",
+          "answer": "네. 실제 웹 브라우저로 화면을 여는 방식을 지원해 일반 정적 페이지뿐 아니라 실시간으로 내용이 불러와지는 공개 페이지도 수집할 수 있습니다."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "데이터 수집 관리자",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "수집 현황 조회, 대상 사이트 설정, 결과 문서 확인 전체 기능을 체험합니다."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "crawl-admin",
+          "label": "데이터 수집 관리 콘솔",
+          "badgeText": "crawl-admin.empasy.io",
+          "cloudUrl": "https://crawl-admin.empasy.io",
+          "buttonLabel": "관리 콘솔 열기",
+          "isPrimary": true,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-watch",
+      "name": "SyncWatch",
+      "subtitle": "국내외·오프라인 보안 피드 · SBOM 정밀 대조 · AI/API/코드 3방향 방어",
+      "englishRoleBadge": "SyncVerse 제품군 보안 모듈 · 보안 취약점 수집 및 점검 규칙 관리",
+      "category": "security",
+      "tierBadge": "확장 모듈",
+      "subdomain": "watch.empasy.io",
+      "repoPath": "sync-watch",
+      "canonicalApiPrefix": "/api/v1/watch",
+      "docUrl": "https://doc.empasy.com/syncwatch/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncWatch_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-watch",
+      "faIconClass": "fas fa-shield-virus",
+      "techTags": [],
+      "summary": "KISA·NVD·CISA 등 국내외 보안 피드와 폐쇄망 오프라인 번들을 수집해 사내 SBOM과 정밀 대조하고, AI(SyncLLM)·API(SyncAPIM)·코드(SyncVerse) 3방향 방어 규칙으로 자동 변환해 샘플 검증·2인 승인·전자서명 배포·4단계 국소 격리까지 완결합니다.",
+      "coreCapabilities": [
+        "KISA·NVD·CISA + 오프라인 피드 & 사내 SBOM 정밀 대조",
+        "AI(SyncLLM)·API(SyncAPIM)·코드(SyncVerse) 3방향 자동 변환",
+        "공격·정상 샘플 검증 → 2인 승인·전자서명 배포 → 4단계 국소 격리"
+      ],
+      "vsLegacyTitle": "기존 보안 취약점 대응 방식",
+      "vsLegacyPoints": [
+        "보안 담당자가 국내외 공식 보안 경보 사이트를 매일 수작업으로 확인하고 관련 여부를 분류해야 합니다.",
+        "취약점 공지를 확인한 뒤 실제 사전 점검 규칙이나 실시간 차단 규칙으로 옮기는 과정이 오래 걸립니다.",
+        "어떤 취약점에 대해 언제 어떤 조치를 했는지 감사 증빙 자료를 정리하기가 번거롭습니다."
+      ],
+      "vsAgentTitle": "SyncWatch 도입 후",
+      "vsAgentPoints": [
+        "KISA·NVD·CISA 등 국내외 공식 보안 피드와 폐쇄망용 오프라인 피드를 통합 수집하고, 사내 SBOM과 정밀 대조해 실제 영향 자산만 정확히 추려냅니다.",
+        "식별된 위협을 AI 게이트웨이(SyncLLM), API 보안(SyncAPIM), 코드 점검(SyncVerse) 3방향 방어 규칙으로 자동 변환합니다.",
+        "공격·정상 샘플 사전 검증을 통과한 규칙만 2인 교차 승인과 전자서명으로 배포하며, 이상 시 4단계 국소 격리로 정상 서비스 영향을 차단합니다."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "국내외 공식·오프라인 피드 & 사내 SBOM 정밀 대조",
+          "description": "KISA·NVD·CISA 등 공인 경보 채널과 망분리 오프라인 보안 번들을 수집하고, 사내 소프트웨어 구성요소(SBOM)와 자동 대조해 실질 영향도만 우선 분류합니다."
+        },
+        {
+          "badgeNo": "02",
+          "title": "AI · API · 코드 3방향 방어 규칙 자동 변환",
+          "description": "하나의 신규 취약점 정보를 SyncLLM(AI 필터), SyncAPIM(API 가상 패치), SyncVerse(코드 사전 점검) 규칙으로 3방향 동시 변환합니다."
+        },
+        {
+          "badgeNo": "03",
+          "title": "샘플 검증 → 2인 승인·전자서명 배포 → 4단계 국소 격리",
+          "description": "공격·정상 트래픽 샘플 사전 검증을 통과한 규칙만 2인 승인과 전자서명 절차를 거쳐 배포하고, 오동작 징후 시 4단계 국소 격리로 안전하게 제어합니다."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "최신 취약점 정보 자동 수집",
+          "description": "연결된 국내외 공식 보안 경보 채널에서 신규 취약점과 보안 권고문을 정기적으로 모읍니다."
+        },
+        {
+          "stepNo": 2,
+          "title": "영향도 분류 및 점검 규칙 정리",
+          "description": "우리 서비스와 관련된 항목을 추려 사전 점검 규칙과 외부 연동 방어 규칙 초안을 준비합니다."
+        },
+        {
+          "stepNo": 3,
+          "title": "검토 후 반영 및 이력 기록",
+          "description": "사전 테스트와 담당자 확인을 거쳐 규칙을 반영하고, 전체 조치 내역을 기록으로 남깁니다."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "자동으로 만들어진 규칙이 정상 서비스 요청을 잘못 막을 우려는 없나요?",
+          "answer": "신규 규칙은 바로 운영에 적용하지 않고, 정상 요청과 공격 예시를 대조하는 사전 확인과 담당자 검토를 거쳐 반영하도록 운영합니다."
+        },
+        {
+          "question": "사내에서 자체적으로 받은 보안 진단 보고서도 함께 등록할 수 있나요?",
+          "answer": "네. 외부 공개 취약점 공지뿐 아니라 사내 보안 진단 문서를 등록해 같은 흐름으로 조치 이력을 관리할 수 있습니다."
+        },
+        {
+          "question": "SyncWatch만 단독으로 취약점 모니터링 용도로 쓸 수 있나요?",
+          "answer": "네. 단독으로 취약점 수집·분류·이력 관리 용도로 사용하거나, 필요 시 SyncAPIM·SyncVerse와 연결해 확장할 수 있습니다."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "보안 총괄 관리자",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "취약점 수집 채널, 규칙 검토, 배포 이력 전체 메뉴를 체험할 수 있습니다."
+        },
+        {
+          "roleTitle": "보안 분석 담당자",
+          "accountId": "secops",
+          "demoAccessCode": "123456",
+          "scopeSummary": "보안 이슈 원장 분석과 규칙 점검 중심으로 체험합니다."
+        },
+        {
+          "roleTitle": "보안 감사 담당자",
+          "accountId": "auditor",
+          "demoAccessCode": "123456",
+          "scopeSummary": "조치 및 배포 이력 조회 화면을 중심으로 확인합니다."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "watch-admin",
+          "label": "보안 위협 관리 콘솔",
+          "badgeText": "watch-admin.empasy.io",
+          "cloudUrl": "https://watch-admin.empasy.io",
+          "buttonLabel": "관리 콘솔 열기",
+          "isPrimary": true,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-shop",
+      "name": "SyncShop",
+      "subtitle": "9모듈 독립 분산(MSA) 자사몰 · 최소 마진 보호 · 관리자 MD·쇼핑 AI 플랫폼",
+      "englishRoleBadge": "SyncVerse 제품군 업무 모듈 · 쇼핑몰 운영 및 가격 관리",
+      "category": "operations",
+      "tierBadge": "확장 모듈",
+      "subdomain": "shop.empasy.io",
+      "repoPath": "sync-shop",
+      "canonicalApiPrefix": "/api/v1/shop",
+      "docUrl": "https://doc.empasy.com/syncshop/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncShop_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-shop",
+      "faIconClass": "fas fa-shopping-bag",
+      "techTags": [],
+      "summary": "9개 독립 분산 마이크로서비스(MSA) 구조로 자사몰 데이터 소유권을 확보하고, 최소 마진 보호·스냅샷 클릭 복원, 관리자 MD AI(상품·리뷰·부진재고·등급 타깃)와 고객용 쇼핑 AI(3줄 리뷰·실시간 재고 질의)까지 갖춘 엔터프라이즈 커머스 플랫폼입니다.",
+      "coreCapabilities": [
+        "9모듈 독립 분산(MSA) 자사몰 · 자사 고객·주문 데이터 완전 소유",
+        "최소 마진 보호 가드 & 가격 스냅샷 클릭 복원",
+        "관리자 MD AI(부진재고·타깃) & 고객 쇼핑 AI(3줄 리뷰·재고 질의)"
+      ],
+      "vsLegacyTitle": "기존 쇼핑몰 운영 방식",
+      "vsLegacyPoints": [
+        "행사 때마다 MD가 엑셀로 할인율을 계산해 수동 입력하다 보면 원가 이하 판매 실수가 생기기 쉽습니다.",
+        "할인을 잘못 적용하거나 행사가 끝났을 때 수백 개 상품의 원래 가격으로 되돌리는 작업이 번거롭습니다.",
+        "프로모션 기간에 검색과 주문이 몰리면 쇼핑몰 전체 속도가 함께 느려지는 문제가 발생합니다."
+      ],
+      "vsAgentTitle": "SyncShop 도입 후",
+      "vsAgentPoints": [
+        "게이트웨이·인증·관리·스토어·검색·모니터링 등 9개 모듈 독립 분산(MSA) 구조로 프로모션 트래픽 급증에도 안정적으로 대응하며 자사 고객·주문 데이터를 온전히 소유합니다.",
+        "상품별 최소 마진 가드로 원가 이하 오등록을 사전 차단하고, 행사 전 가격 스냅샷을 원클릭으로 즉시 복원합니다.",
+        "관리자용 MD AI(상품 설명·리뷰 분석·부진재고 판촉·등급 타깃)와 구매자용 쇼핑 AI(3줄 리뷰 요약·실시간 재고 질의)를 기본 탑재했습니다."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "9모듈 독립 분산(MSA) 자사몰 & 자사 데이터 소유",
+          "description": "9개 독립 마이크로서비스 구조로 트래픽 집중 구간만 탄력 확장하며, 플랫폼 종속 없이 자사 고객·행동·주문 데이터를 자체 DB에 온전히 축적합니다."
+        },
+        {
+          "badgeNo": "02",
+          "title": "최소 마진 보호 가드 & 가격 스냅샷 클릭 복원",
+          "description": "할인·타임딜 일괄 변경 전 원가·최소 마진 하한을 자동 검증해 역마진을 예방하고, 변경 직전 가격 스냅샷을 저장해 클릭 한 번으로 원복합니다."
+        },
+        {
+          "badgeNo": "03",
+          "title": "관리자 MD AI & 구매자 쇼핑 AI(3줄 리뷰·재고 질의)",
+          "description": "MD를 위한 상품 카피·부진재고 대응·회원 등급 타깃 추천과 구매자를 위한 3줄 리뷰 요약·실시간 옵션/재고 자연어 질의를 제공합니다."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "대상 상품과 마진 기준 확인",
+          "description": "가격을 조정할 상품군과 현재 재고, 설정해 둔 최소 마진 기준을 먼저 확인합니다."
+        },
+        {
+          "stepNo": 2,
+          "title": "직전 가격 저장 후 판매가 반영",
+          "description": "변경 직전의 가격 기록을 남긴 뒤 기준을 통과한 상품에 새 판매가와 행사를 적용합니다."
+        },
+        {
+          "stepNo": 3,
+          "title": "스토어 확인 및 필요 시 원복",
+          "description": "구매자 쇼핑몰 화면에서 반영 결과를 확인하고, 행사 종료 후 저장된 기록으로 원래 가격을 복원합니다."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "판매가 일괄 수정 시 원가 미만으로 등록되는 오류를 어떻게 방지하나요?",
+          "answer": "상품별 최소 마진 기준을 미리 설정해 두면, 기준보다 낮은 가격으로 변경하려는 요청을 사전에 걸러내거나 관리자 확인을 거치도록 안내합니다."
+        },
+        {
+          "question": "구매자가 보는 쇼핑몰 화면도 함께 제공되나요?",
+          "answer": "네. 관리자 콘솔과 함께 모바일·PC 반응형 구매자 쇼핑몰 화면이 함께 구성되어 있어 바로 체험해 보실 수 있습니다."
+        },
+        {
+          "question": "다른 엠파시 제품 없이 SyncShop만 단독으로 도입할 수 있나요?",
+          "answer": "네. SyncShop만 단독으로 구축해 운영할 수 있으며, 필요할 때 SyncCMS나 SyncInsight를 추가로 연결할 수 있습니다."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "쇼핑몰 총괄 관리자",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "관리 콘솔에서 상품, 재고, 주문, 쿠폰, 가격 관리 전체 기능을 체험할 수 있습니다."
+        },
+        {
+          "roleTitle": "상품 담당 MD",
+          "accountId": "productAdmin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "상품 등록, 브랜드, 가격 및 재고 관리 메뉴 중심으로 체험합니다."
+        },
+        {
+          "roleTitle": "주문·배송 담당자",
+          "accountId": "orderAdmin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "주문 조회, 출고 처리, 반품·환불 심사 메뉴 중심으로 체험합니다."
+        },
+        {
+          "roleTitle": "일반 구매자 (스토어용)",
+          "accountId": "member",
+          "demoAccessCode": "123456",
+          "scopeSummary": "구매자 쇼핑몰 화면에서 장바구니와 주문 흐름을 체험할 때 사용합니다."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "shop-admin",
+          "label": "쇼핑몰 관리 콘솔",
+          "badgeText": "shop-admin.empasy.io",
+          "cloudUrl": "https://shop-admin.empasy.io",
+          "buttonLabel": "관리 콘솔 열기",
+          "isPrimary": true,
+          "isDownload": false
+        },
+        {
+          "id": "shop-app",
+          "label": "구매자 쇼핑몰 화면",
+          "badgeText": "shop-app.empasy.io",
+          "cloudUrl": "https://shop-app.empasy.io",
+          "buttonLabel": "쇼핑몰 열기",
+          "isPrimary": false,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-ops",
+      "name": "SyncOps",
+      "subtitle": "이중 단가 실시간 손익 · 90일 현금흐름 · AI 세무 · 하도급 15일 감시 SI ERP",
+      "englishRoleBadge": "SyncVerse 제품군 업무 모듈 · SI 프로젝트 및 손익 관리",
+      "category": "operations",
+      "tierBadge": "확장 모듈",
+      "subdomain": "ops.empasy.io",
+      "repoPath": "sync-ops",
+      "canonicalApiPrefix": "/api/v1/ops",
+      "docUrl": "https://doc.empasy.com/syncops/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncOps_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-ops",
+      "faIconClass": "fas fa-briefcase",
+      "techTags": [],
+      "summary": "수주형 IT·SI 및 R&D 기업을 위해 계약·원가 이중 단가 실시간 프로젝트 손익(P&L), 90일 현금흐름 예측, AI 세무(법인카드 분개·은행/홈택스 대조·부가세), KOSA 매칭·M/M 가동률·입찰 프로필, 하도급 15일·4대 보증·전자연구노트 감시를 통합 제공합니다.",
+      "coreCapabilities": [
+        "이중 단가 실시간 프로젝트 손익(P&L) & 90일 현금흐름 예측",
+        "AI 세무 (법인카드 분개 · 은행/홈택스 대조 · 부가세)",
+        "KOSA 매칭·M/M 가동률·입찰 프로필 & 하도급 15일·4대 보증 감시"
+      ],
+      "vsLegacyTitle": "기존 SI 사업 관리 방식",
+      "vsLegacyPoints": [
+        "프로젝트별 투입 인력과 실제 원가가 여러 엑셀 파일에 흩어져 있어 적자 위험을 뒤늦게 알게 됩니다.",
+        "입찰·계약·선급금·하자보증 만기일이나 하도급 지급 기한을 수작업으로 관리하다 누락 위험이 생깁니다.",
+        "투입 예정·철수 예정 인력 현황을 한눈에 보기 어려워 인력 배치 의사결정이 늦어집니다."
+      ],
+      "vsAgentTitle": "SyncOps 도입 후",
+      "vsAgentPoints": [
+        "계약 단가와 실제 원가의 이중 단가 구조로 프로젝트별 실시간 손익(P&L)을 집계하고, 수금·지출 일정을 반영한 90일 현금흐름을 예측합니다.",
+        "법인카드 자동 분개, 은행 입출금·홈택스 세금계산서 대조, 부가세 예비 집계까지 AI 세무 기능으로 정산 수작업을 줄입니다.",
+        "KOSA 등급 매칭·M/M 가동률 간트·입찰 프로필 자동 구성과 함께 하도급 15일 지급 기한·4대 보증보험 만기·전자연구노트를 실시간 감시합니다."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "이중 단가 실시간 손익(P&L) & 90일 현금흐름 예측",
+          "description": "수주 계약 단가와 실투입 원가를 프로젝트별로 실시간 대조해 적자 신호를 조기 포착하고, 매출·매입 예정일 기반 90일 현금흐름을 시각화합니다."
+        },
+        {
+          "badgeNo": "02",
+          "title": "AI 세무 (법인카드 분개 · 은행/홈택스 대조 · 부가세)",
+          "description": "법인카드 사용 내역의 계정과목 자동 분개, 은행 거래와 홈택스 전자세금계산서 교차 대조, 부가세 신고 기초 자료 정리를 지원합니다."
+        },
+        {
+          "badgeNo": "03",
+          "title": "KOSA 인력·입찰 프로필 & 하도급 15일·4대 보증·연구노트",
+          "description": "KOSA 기술 등급 기반 투입 매칭·M/M 가동률 간트·입찰 프로필 생성과 하도급 15일 지급 기한·4대 보증보험 만기·전자연구노트 준수를 통합 감시합니다."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "프로젝트 계약 및 인력 계획 등록",
+          "description": "수주 금액, 계약 기간, 투입 예정 인력과 보증보험 일정을 등록합니다."
+        },
+        {
+          "stepNo": 2,
+          "title": "실투입 현황 및 기한 자동 집계",
+          "description": "월별 투입 현황이 쌓이면 프로젝트별 손익과 인력 가동률, 임박한 기한이 자동으로 정리됩니다."
+        },
+        {
+          "stepNo": 3,
+          "title": "경영 현황 확인 및 선제 대응",
+          "description": "공수가 초과되는 프로젝트나 만기 임박 증권을 미리 확인해 일정과 리소스를 조정합니다."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "중소·중견 IT 서비스 기업이나 연구개발 법인에 맞나요?",
+          "answer": "네. 수주 계약 기반의 SI·SM 프로젝트와 정부 R&D 과제를 함께 수행하는 국내 기업의 실무 흐름에 맞춰 설계되었습니다."
+        },
+        {
+          "question": "역할에 따라 임원·PM·재무 담당자가 보는 화면을 나눌 수 있나요?",
+          "answer": "네. SyncBoot 권한 구조를 기반으로 직책과 담당 프로젝트에 따라 조회 가능한 손익과 인건비 범위를 세밀하게 제한할 수 있습니다."
+        },
+        {
+          "question": "기존에 쓰던 엑셀 데이터를 옮겨 올 수 있나요?",
+          "answer": "네. 프로젝트 목록, 인력 정보, 계약 내역 등 기존 엑셀 자료를 양식에 맞춰 일괄 등록하고 이어서 관리할 수 있습니다."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "총괄 관리자",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "전사 손익 현황, 계약·보증 관리, 인력 배정, 연구노트 전체 기능을 확인합니다."
+        },
+        {
+          "roleTitle": "사업 총괄 매니저 (PMO)",
+          "accountId": "choiyj",
+          "demoAccessCode": "123456",
+          "scopeSummary": "다수 프로젝트 손익 비교와 인력 가동률 관리 중심으로 체험합니다."
+        },
+        {
+          "roleTitle": "프로젝트 매니저 (PM)",
+          "accountId": "hongkd",
+          "demoAccessCode": "123456",
+          "scopeSummary": "담당 프로젝트의 투입 공수와 일정 관리 화면을 확인합니다."
+        },
+        {
+          "roleTitle": "재무·정산 담당자",
+          "accountId": "jungde",
+          "demoAccessCode": "123456",
+          "scopeSummary": "매출·매입 정산과 보증보험·하도급 기한 관리 화면을 확인합니다."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "ops-admin",
+          "label": "SI 사업운영 관리 콘솔",
+          "badgeText": "ops-admin.empasy.io",
+          "cloudUrl": "https://ops-admin.empasy.io",
+          "buttonLabel": "관리 콘솔 열기",
+          "isPrimary": true,
+          "isDownload": false
+        }
+      ]
+    }
+  ],
+  "infraServices": []
+}

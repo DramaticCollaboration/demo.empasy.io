@@ -1,0 +1,2053 @@
+{
+  "portalMeta": {
+    "title": "Empasy SyncVerse Suite Unified Demo Portal",
+    "portalSubdomain": "demo.empasy.io",
+    "corporateSiteUrl": "https://empasy.io",
+    "techDocsUrl": "https://doc.empasy.com/en/",
+    "contactEmail": "poh@empasy.com",
+    "resetScheduleNotice": "All data entered or modified in the live demo resets daily at 04:00 AM KST.",
+    "defaultMasterId": "admin",
+    "defaultMasterCode": "123456"
+  },
+  "productGroups": [
+    {
+      "key": "flagship",
+      "navLabel": "Core Solutions",
+      "title": "6 Core Solutions",
+      "description": "Six foundational products adopted first across enterprise projects—collaboration, QA, AI gateway, API security, back-office, and web. Experience the live environments with no installation required."
+    },
+    {
+      "key": "data-ai",
+      "navLabel": "Data & AI Modules",
+      "title": "Data & AI Extension Modules",
+      "description": "Natural-language internal data lookup and resilient public web data collection."
+    },
+    {
+      "key": "security",
+      "navLabel": "Security Modules",
+      "title": "Security Management Extension Modules",
+      "description": "Global security advisory tracking and automated inspection/defense rule governance."
+    },
+    {
+      "key": "operations",
+      "navLabel": "Business & Ops Modules",
+      "title": "Business & Service Operations Modules",
+      "description": "Margin-protected online store operations and SI project P&L, staffing, and surety bond deadline management."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "scenario-backoffice-flow",
+      "categoryBadge": "Flagship Suite · Enterprise Back Office",
+      "title": "Internal Admin Setup, Collaboration & Staged Approval",
+      "painPoint": "Rebuilding sign-in, permissions, and approval workflows for every new internal admin tool makes change tracking slow and inconsistent.",
+      "expectedOutcome": "Start quickly on standardized permissions and e-approvals, then coordinate requests in SyncVerse Workspace and approve diffs safely.",
+      "targetPersona": "IT Planners · Engineering Leads · System Admins",
+      "summary": "Explore SyncBoot's standardized organization, permission, and e-approval screens, then continue through SyncVerse Unified Workspace and Approval Center for diff review and staged sign-off.",
+      "estimatedMinutes": 5,
+      "workflowFlowLabel": "1. Org, Permissions & E-Approval (SyncBoot) → 2. Workspace Collaboration (SyncVerse) → 3. Diff Review & Staged Approval (SyncVerse)",
+      "roleSwitchTip": "",
+      "hasApprovalGuideLink": false,
+      "steps": [
+        {
+          "stepOrder": 1,
+          "productId": "sync-boot",
+          "productName": "SyncBoot",
+          "actionTitle": "Review Org-Linked Menu Permissions & E-Approval",
+          "actionDetail": "Inspect department and role-based menu permissions, enterprise e-approval routing, and operational reports directly.",
+          "subdomain": "boot-admin.empasy.io",
+          "demoUrl": "https://boot-admin.empasy.io/showcase/approval-wizard",
+          "menuPath": "Samples > E-Approval · System > Users & Roles",
+          "tryPoint": "Explore the multi-step approval draft wizard and role-based menu permission controls.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 2,
+          "productId": "sync-verse",
+          "productName": "SyncVerse",
+          "actionTitle": "Coordinate Requirements & Tasks in Unified Workspace",
+          "actionDetail": "Experience the primary workspace where planners, engineers, and QA refine requirements conversationally and track issues and releases.",
+          "subdomain": "verse-app.empasy.io",
+          "demoUrl": "https://verse-app.empasy.io",
+          "secondaryLink": {
+            "label": "Code Studio ↗",
+            "url": "https://verse-studio.empasy.io"
+          },
+          "menuPath": "Workspace · Issue Board · Approvals",
+          "tryPoint": "Browse the conversational workspace and issue/release boards, or open Code Studio alongside it.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 3,
+          "productId": "sync-verse",
+          "productName": "SyncVerse",
+          "actionTitle": "Compare Before/After Changes & Approve",
+          "actionDetail": "Review change request diffs side by side and complete role-based human approval with full audit logging in the admin console.",
+          "subdomain": "verse-admin.empasy.io",
+          "demoUrl": "https://verse-admin.empasy.io/governance/hitl-approval",
+          "menuPath": "System Admin Console > Approval Center",
+          "tryPoint": "Open a pending approval item to inspect before/after diffs and try the Approve or Reject controls.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario-web-qa-flow",
+      "categoryBadge": "Flagship Suite · Websites · Quality Assurance",
+      "title": "Website Publishing, Visual QA & Instant Recheck",
+      "painPoint": "Every website or multilingual update forces teams to manually check search metadata and layout regressions page by page.",
+      "expectedOutcome": "Verify search and accessibility readiness before publishing, then audit links and layout overlaps post-release with one-click Kanban re-verification.",
+      "targetPersona": "Web Operators · Marketing Teams · QA Leads",
+      "summary": "Review multilingual content checks and pre-publish audits in SyncCMS, then follow full link/overlap audits and one-click Bug Kanban re-verification in SyncETA.",
+      "estimatedMinutes": 5,
+      "workflowFlowLabel": "1. Content, Multilingual & Pre-Publish Audit (SyncCMS) → 2. Full Link/Layout Audit & Kanban Recheck (SyncETA)",
+      "roleSwitchTip": "",
+      "hasApprovalGuideLink": false,
+      "steps": [
+        {
+          "stepOrder": 1,
+          "productId": "sync-cms",
+          "productName": "SyncCMS",
+          "actionTitle": "Editorial Review & Pre-Publish Quality Audit",
+          "actionDetail": "Manage multi-site content in one workspace and review pre-publish SEO, accessibility, and multilingual localization results.",
+          "subdomain": "cms-admin.empasy.io",
+          "demoUrl": "https://cms-admin.empasy.io/cms/content",
+          "secondaryLink": {
+            "label": "View Published Site ↗",
+            "url": "https://cms-app.empasy.io"
+          },
+          "menuPath": "Content Management · Quality Audit · Localization",
+          "tryPoint": "Check the article list, localization workbench, and quality scores, then compare with the live published website.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 2,
+          "productId": "sync-eta",
+          "productName": "SyncETA",
+          "actionTitle": "Full Link & Overlap Audit with Bug Kanban Recheck",
+          "actionDetail": "Automatically catch broken 404 links and text overlaps after publishing, then re-verify screenshot-attached tickets in one click.",
+          "subdomain": "eta-admin.empasy.io",
+          "demoUrl": "https://eta-admin.empasy.io/eta/dashboard",
+          "secondaryLink": {
+            "label": "Download PC App ↗",
+            "url": "https://empasy.io/en/download_eta.html"
+          },
+          "menuPath": "Project Dashboard · Defect Diagnostics · Bug Kanban",
+          "tryPoint": "Inspect live diagnostic reports in the web console, or download the desktop app to record scenarios directly on your PC.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario-data-ai-flow",
+      "categoryBadge": "Data & AI Suite · All 3 Modules",
+      "title": "External Web Collection to Conversational BI & AI Governance",
+      "painPoint": "Web data collection, internal business analytics, and AI cost/privacy governance are often siloed across disconnected tools.",
+      "expectedOutcome": "Collect clean public web data with SyncCrawl, query enterprise DBs via SyncInsight inside SyncVerse, and govern AI cost and PII masking in SyncLLM.",
+      "targetPersona": "Data Analysts · Business Planners · AI Operators",
+      "summary": "Inspect normalized web documents in SyncCrawl, ask natural-language questions via SyncInsight integrated inside SyncVerse, and review PII masking trails in SyncLLM.",
+      "estimatedMinutes": 6,
+      "workflowFlowLabel": "1. Web Data Collection (SyncCrawl) → 2. Conversational BI (SyncInsight · In SyncVerse) → 3. AI Cost & Privacy Masking (SyncLLM)",
+      "roleSwitchTip": "",
+      "hasApprovalGuideLink": false,
+      "steps": [
+        {
+          "stepOrder": 1,
+          "productId": "sync-crawl",
+          "productName": "SyncCrawl",
+          "actionTitle": "Automated Web Collection & Clean Document Review",
+          "actionDetail": "Collect public web data under safe crawl policies and rate limits, then inspect ad-free, normalized structured documents.",
+          "subdomain": "crawl-admin.empasy.io",
+          "demoUrl": "https://crawl-admin.empasy.io/crawl/document",
+          "menuPath": "Results > Collected Documents · Safe Crawl Policy",
+          "tryPoint": "Explore normalized, masked documents alongside per-site schedules and compliance rules.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 2,
+          "productId": "sync-insight",
+          "productName": "SyncInsight",
+          "integrationBadge": "In SyncVerse",
+          "actionTitle": "Natural-Language Data Querying & Connected DBs",
+          "actionDetail": "Inside the SyncVerse Admin Console's [Data Analytics] menu, ask everyday business questions to generate tables, charts, query criteria, and inspect connected DBs.",
+          "subdomain": "verse-admin.empasy.io",
+          "demoUrl": "https://verse-admin.empasy.io/analytics/nl2sql",
+          "secondaryLink": {
+            "label": "Query in Workspace ↗",
+            "url": "https://verse-app.empasy.io/knowledge/nl2sql"
+          },
+          "menuPath": "SyncVerse Console > Data Analytics > Data Q&A · DB Connections",
+          "tryPoint": "Click a sample question to see tables and charts generated in real time, then check connected enterprise DBs.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 3,
+          "productId": "sync-llm",
+          "productName": "SyncLLM",
+          "actionTitle": "Review AI Usage, Caching & Sensitive Data Masking",
+          "actionDetail": "Inspect per-model usage, similar-query reuse savings, failover routing, and automatic PII masking audit logs.",
+          "subdomain": "llm-admin.empasy.io",
+          "demoUrl": "https://llm-admin.empasy.io/llm/request-logs",
+          "menuPath": "Dashboard · Request Logs · AI Providers",
+          "tryPoint": "Review request logs to see how personal details are automatically masked before reaching external models.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario-security-flow",
+      "categoryBadge": "Security Suite · Both Modules",
+      "title": "Vulnerability Advisory Response & API Security Audit",
+      "painPoint": "Managing newly disclosed security advisories separately from undocumented shadow APIs slows down incident response.",
+      "expectedOutcome": "SyncWatch turns incoming vulnerability feeds into verified inspection rules while SyncAPIM uncovers shadow endpoints and anomalous traffic.",
+      "targetPersona": "Security Officers · Infrastructure Operators · API Architects",
+      "summary": "Review collected vulnerability advisories and inspection rules in SyncWatch, then inspect undocumented endpoints and threat detection events in SyncAPIM.",
+      "estimatedMinutes": 4,
+      "workflowFlowLabel": "1. Vulnerability Advisories & Rules (SyncWatch) → 2. Shadow API Discovery & Threat Audit (SyncAPIM)",
+      "roleSwitchTip": "",
+      "hasApprovalGuideLink": false,
+      "steps": [
+        {
+          "stepOrder": 1,
+          "productId": "sync-watch",
+          "productName": "SyncWatch",
+          "actionTitle": "Collect Security Advisories & Review Detection Rules",
+          "actionDetail": "Automatically aggregate global and domestic vulnerability feeds (CVE, KEV, KISA) and govern pre-check and runtime defense rules.",
+          "subdomain": "watch-admin.empasy.io",
+          "demoUrl": "https://watch-admin.empasy.io/watch/advisories",
+          "menuPath": "Security Advisories · Rule Governance · Dispatch History",
+          "tryPoint": "Inspect severity triage in the advisory ledger and review verified rule dispatch logs.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 2,
+          "productId": "sync-apim",
+          "productName": "SyncAPIM",
+          "actionTitle": "Discover Undocumented Endpoints & Threat Logs",
+          "actionDetail": "Inventory shadow endpoints from live traffic, detect schema drift and sensitive-data leaks, and review anomalous attack attempts.",
+          "subdomain": "apim-admin.empasy.io",
+          "demoUrl": "https://apim-admin.empasy.io/apim/endpoints",
+          "menuPath": "Endpoint Inventory · Spec Drift · Threat Detection Logs",
+          "tryPoint": "Explore endpoints discovered from live traffic and inspect detailed threat detection events.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario-commerce-flow",
+      "categoryBadge": "Business Ops · E-Commerce",
+      "title": "Margin-Protected Commerce Ops & Storefront Verification",
+      "painPoint": "Bulk campaign discounts risk below-cost pricing errors, and storefront layout bugs often go unnoticed right after promotions launch.",
+      "expectedOutcome": "Safely adjust prices with margin guardrails, verify changes live on the buyer storefront, and run automated UI checks with SyncETA.",
+      "targetPersona": "Commerce Operators · Merchandisers (MD) · QA Teams",
+      "summary": "Review margin-protected catalog and promotion controls in SyncShop Admin, inspect the live buyer storefront, and verify campaign pages automatically with SyncETA.",
+      "estimatedMinutes": 5,
+      "workflowFlowLabel": "1. Catalog, Margin & Promotions (SyncShop) → 2. Live Storefront Check (SyncShop Store) → 3. Automated Storefront QA (SyncETA)",
+      "roleSwitchTip": "",
+      "hasApprovalGuideLink": false,
+      "steps": [
+        {
+          "stepOrder": 1,
+          "productId": "sync-shop",
+          "productName": "SyncShop",
+          "actionTitle": "Margin Guardrails, Pricing & Campaign Management",
+          "actionDetail": "Manage product pricing and inventory with minimum-margin checks, snapshot rollback, flash deals, coupons, and order fulfillment.",
+          "subdomain": "shop-admin.empasy.io",
+          "demoUrl": "https://shop-admin.empasy.io/pms/product",
+          "menuPath": "Products > Catalog · Promotions > Flash Sales & Coupons",
+          "tryPoint": "Review product pricing and inventory tables alongside flash sale and order fulfillment views.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 2,
+          "productId": "sync-shop",
+          "productName": "SyncShop",
+          "actionTitle": "Verify Live Buyer Storefront & Cart Flow",
+          "actionDetail": "Experience how products, pricing, and active campaigns configured in the admin console render on the customer-facing storefront.",
+          "subdomain": "shop-app.empasy.io",
+          "demoUrl": "https://shop-app.empasy.io",
+          "menuPath": "Storefront Home · Product Detail · Shopping Cart",
+          "tryPoint": "Browse products, add items to the cart, and sign in with the same unified demo account to test checkout.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Demo Account",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 3,
+          "productId": "sync-eta",
+          "productName": "SyncETA",
+          "actionTitle": "Automated Promotion & Checkout Page Diagnostics",
+          "actionDetail": "Scan product and checkout pages before and after campaign launches for broken links or text overlaps and re-verify tickets in one click.",
+          "subdomain": "eta-admin.empasy.io",
+          "demoUrl": "https://eta-admin.empasy.io/eta/dashboard",
+          "secondaryLink": {
+            "label": "Download PC App ↗",
+            "url": "https://empasy.io/en/download_eta.html"
+          },
+          "menuPath": "Project Dashboard · Defect Diagnostics · Bug Kanban",
+          "tryPoint": "Review scheduled check reports and one-click [Check Now] defect re-verification tickets.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario-si-ops-flow",
+      "categoryBadge": "Business Ops · SI Project Management",
+      "title": "SI Project P&L, Staffing & Executive Analytics",
+      "painPoint": "Tracking project effort, actual labor cost, and statutory bond deadlines across spreadsheets delays margin risk detection.",
+      "expectedOutcome": "Manage project P&L, surety deadlines, and staffing Gantt charts on SyncBoot permissions, then inspect executive variance reports via SyncInsight inside SyncVerse.",
+      "targetPersona": "Executives · PMO · Project Managers · Finance Teams",
+      "summary": "Inspect role-based access in SyncBoot, review project P&L, surety alerts, and staffing schedules in SyncOps, and explore executive reports in SyncVerse's integrated SyncInsight.",
+      "estimatedMinutes": 5,
+      "workflowFlowLabel": "1. Role-Based Access Base (SyncBoot) → 2. Project P&L, Bonds & Staffing (SyncOps) → 3. Executive Reports (SyncInsight · In SyncVerse)",
+      "roleSwitchTip": "",
+      "hasApprovalGuideLink": false,
+      "steps": [
+        {
+          "stepOrder": 1,
+          "productId": "sync-boot",
+          "productName": "SyncBoot",
+          "actionTitle": "Role-Based Access Scope & Audit Trail Foundation",
+          "actionDetail": "Inspect the standardized org-chart permission model and audit logs that govern what executives, PMs, and finance staff can view.",
+          "subdomain": "boot-admin.empasy.io",
+          "demoUrl": "https://boot-admin.empasy.io/system/user",
+          "menuPath": "System > Users & Roles · Audit Logs",
+          "tryPoint": "Check org-linked user accounts and fine-grained menu and action permission controls.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 2,
+          "productId": "sync-ops",
+          "productName": "SyncOps",
+          "actionTitle": "Contract vs. Actual P&L, Bonds & Staffing Gantt",
+          "actionDetail": "Monitor project profitability matrices, 4-type surety bond and subcontracting deadline alerts, and skill-grade staffing Gantt charts.",
+          "subdomain": "ops-admin.empasy.io",
+          "demoUrl": "https://ops-admin.empasy.io/executive/profit-matrix",
+          "menuPath": "Profitability Matrix · Compliance Alerts · Staffing Gantt",
+          "tryPoint": "Spot cost-overrun risk indicators, upcoming surety bond expirations, and monthly staffing allocations.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        },
+        {
+          "stepOrder": 3,
+          "productId": "sync-insight",
+          "productName": "SyncInsight",
+          "integrationBadge": "In SyncVerse",
+          "actionTitle": "Executive Summary Reports on Connected Project Data",
+          "actionDetail": "Inspect variance summary reports and data lineage directly inside SyncVerse [Data Analytics], connected read-only to the SyncOps database.",
+          "subdomain": "verse-admin.empasy.io",
+          "demoUrl": "https://verse-admin.empasy.io/analytics/research",
+          "menuPath": "SyncVerse Console > Data Analytics > Reports · Data Flow",
+          "tryPoint": "Open a summary report and data lineage map to trace how executive metrics tie back to source tables.",
+          "recommendedAccount": {
+            "roleLabel": "Unified Admin",
+            "accountId": "admin",
+            "accessCode": "123456"
+          }
+        }
+      ]
+    }
+  ],
+  "topologyNodes": [
+    {
+      "id": "node-sync-verse",
+      "productId": "sync-verse",
+      "label": "SyncVerse",
+      "tierLevel": 1,
+      "roleSummary": "5-Stage Spec · 15+ Coding AIs · Approval",
+      "shortTag": "AI Dev Hub",
+      "architectureZone": "flagship",
+      "isHub": true,
+      "subdomain": "verse.empasy.io",
+      "connectedTo": [
+        "sync-eta",
+        "sync-boot",
+        "sync-cms",
+        "sync-insight",
+        "sync-llm",
+        "sync-crawl",
+        "sync-apim",
+        "sync-watch",
+        "sync-shop",
+        "sync-ops"
+      ],
+      "protocolLabel": "REST · MCP Hub"
+    },
+    {
+      "id": "node-sync-eta",
+      "productId": "sync-eta",
+      "label": "SyncETA",
+      "tierLevel": 1,
+      "roleSummary": "Patented Web & Real-Device QA",
+      "shortTag": "Patented QA",
+      "architectureZone": "flagship",
+      "subdomain": "eta.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-cms",
+        "sync-shop"
+      ],
+      "protocolLabel": "REST · Desktop App"
+    },
+    {
+      "id": "node-sync-llm",
+      "productId": "sync-llm",
+      "label": "SyncLLM",
+      "tierLevel": 1,
+      "roleSummary": "0% AI Fee · AI Basic Act Audit",
+      "shortTag": "AI Gateway",
+      "architectureZone": "flagship",
+      "subdomain": "llm.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-insight",
+        "sync-crawl",
+        "sync-cms"
+      ],
+      "protocolLabel": "AI Proxy · MCP"
+    },
+    {
+      "id": "node-sync-apim",
+      "productId": "sync-apim",
+      "label": "SyncAPIM",
+      "tierLevel": 1,
+      "roleSummary": "Server Traffic Map · Verified Patching",
+      "shortTag": "API Security",
+      "architectureZone": "flagship",
+      "subdomain": "apim.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-watch",
+        "sync-boot"
+      ],
+      "protocolLabel": "REST · Security"
+    },
+    {
+      "id": "node-sync-boot",
+      "productId": "sync-boot",
+      "label": "SyncBoot",
+      "tierLevel": 1,
+      "roleSummary": "50+ Enterprise SI Kits & RBAC",
+      "shortTag": "Core Foundation",
+      "architectureZone": "flagship",
+      "isFoundation": true,
+      "subdomain": "boot.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-ops",
+        "sync-cms",
+        "sync-shop",
+        "sync-apim"
+      ],
+      "protocolLabel": "Shared Roles · REST"
+    },
+    {
+      "id": "node-sync-cms",
+      "productId": "sync-cms",
+      "label": "SyncCMS",
+      "tierLevel": 1,
+      "roleSummary": "No-Code · Fact-Check · SEO/GEO",
+      "shortTag": "Content Hub",
+      "architectureZone": "flagship",
+      "subdomain": "cms.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-eta",
+        "sync-boot",
+        "sync-llm"
+      ],
+      "protocolLabel": "REST · MCP"
+    },
+    {
+      "id": "node-sync-insight",
+      "productId": "sync-insight",
+      "label": "SyncInsight",
+      "tierLevel": 2,
+      "roleSummary": "HWPX / PDF & DB NL Analytics",
+      "shortTag": "NL Analytics",
+      "architectureZone": "data-ai",
+      "subdomain": "insight.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-crawl",
+        "sync-llm",
+        "sync-ops"
+      ],
+      "protocolLabel": "Built into SyncVerse"
+    },
+    {
+      "id": "node-sync-crawl",
+      "productId": "sync-crawl",
+      "label": "SyncCrawl",
+      "tierLevel": 2,
+      "roleSummary": "Learn Once, Fixed-Cost API Crawl",
+      "shortTag": "Web Capture",
+      "architectureZone": "data-ai",
+      "subdomain": "crawl.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-insight",
+        "sync-llm"
+      ],
+      "protocolLabel": "REST · MCP"
+    },
+    {
+      "id": "node-sync-watch",
+      "productId": "sync-watch",
+      "label": "SyncWatch",
+      "tierLevel": 2,
+      "roleSummary": "SBOM Match · AI/API/Code Defense",
+      "shortTag": "Threat Watch",
+      "architectureZone": "security",
+      "subdomain": "watch.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-apim"
+      ],
+      "protocolLabel": "Advisory Feed · MCP"
+    },
+    {
+      "id": "node-sync-shop",
+      "productId": "sync-shop",
+      "label": "SyncShop",
+      "tierLevel": 3,
+      "roleSummary": "9-Module MSA Commerce · Margin Guard",
+      "shortTag": "MSA Commerce",
+      "architectureZone": "operations",
+      "subdomain": "shop.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-eta",
+        "sync-boot"
+      ],
+      "protocolLabel": "REST · MCP"
+    },
+    {
+      "id": "node-sync-ops",
+      "productId": "sync-ops",
+      "label": "SyncOps",
+      "tierLevel": 3,
+      "roleSummary": "Dual-Rate P&L · AI Tax · 90d Cashflow",
+      "shortTag": "SI ERP",
+      "architectureZone": "operations",
+      "subdomain": "ops.empasy.io",
+      "connectedTo": [
+        "sync-verse",
+        "sync-boot",
+        "sync-insight"
+      ],
+      "protocolLabel": "REST · MCP"
+    }
+  ],
+  "products": [
+    {
+      "id": "sync-verse",
+      "name": "SyncVerse",
+      "subtitle": "5-Stage Spec Studio · 15+ Isolated Coding AIs · Segregated Approval Hub",
+      "englishRoleBadge": "SyncVerse Suite Core · Unified Collaboration & Approval",
+      "category": "flagship",
+      "tierBadge": "Core Solution",
+      "subdomain": "verse.empasy.io",
+      "repoPath": "sync-verse",
+      "canonicalApiPrefix": "/api/v1/verse",
+      "docUrl": "https://doc.empasy.com/en/syncverse/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncVerse_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-verse",
+      "faIconClass": "fas fa-network-wired",
+      "techTags": [],
+      "summary": "Govern the entire software lifecycle in one workspace: 5-stage Specification Studio with auto-synced Word/Excel deliverables, sandboxed vendor-free switching across 15+ coding AIs, AI DBA zero-downtime schema checks, author self-approval blocking (SoD), and snapshot rollback.",
+      "coreCapabilities": [
+        "5-Stage Spec Studio & Auto-Synced Word/Excel Deliverables",
+        "15+ Sandboxed Coding AIs & AI DBA Zero-Downtime DB Checks",
+        "Author Self-Approval Block (SoD) & Instant Snapshot Rollback"
+      ],
+      "vsLegacyTitle": "Traditional Workflow",
+      "vsLegacyPoints": [
+        "Requirements, system changes, test results, and approval records are scattered across separate tools, obscuring overall progress.",
+        "When an issue occurs after a change goes live, tracing who changed what and rolling back takes significant time.",
+        "Teams must sign in separately to admin consoles, websites, and testing tools to coordinate releases."
+      ],
+      "vsAgentTitle": "With SyncVerse",
+      "vsAgentPoints": [
+        "Structure requirements, UI, schema, API, and QA criteria in a 5-stage Spec Studio while keeping official Word/Excel project deliverables automatically up to date.",
+        "Swap freely across 15+ commercial or local coding AIs inside isolated sandboxes, while AI DBA verifies zero-downtime safety before any DB schema change.",
+        "Enforce Segregation of Duties (blocking author self-approval), visual diff review, and instant snapshot rollback—acting as a governance gate even for teams already using coding agents."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "5-Stage Spec Studio & Auto-Synced Deliverables",
+          "description": "Break requests down across 5 structured design stages and automatically keep Word and Excel engineering deliverables aligned with every approved change."
+        },
+        {
+          "badgeNo": "02",
+          "title": "15+ Isolated Coding AIs & AI DBA Checks",
+          "description": "Run Claude, Codex, Gemini, or local LLMs in isolated sandboxes with zero vendor lock-in, and let AI DBA verify table locks and migration impact before release."
+        },
+        {
+          "badgeNo": "03",
+          "title": "Segregated Approval, Snapshot Rollback & QA Gate",
+          "description": "Block author self-approval at the system level, inspect diffs before production release, roll back via snapshots, and connect via MCP/A2A as an independent QA and approval gate."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "Structure Work Requests",
+          "description": "Planners or operators enter requested changes, and SyncVerse organizes actionable task lists and review drafts."
+        },
+        {
+          "stepNo": 2,
+          "title": "Automated Checks & Diff Comparison",
+          "description": "Before deployment, reviewers inspect quality and security check results alongside clear before/after change diffs."
+        },
+        {
+          "stepNo": 3,
+          "title": "Approved Release & Full Audit Log",
+          "description": "Once authorized reviewers approve, changes are applied and recorded permanently in the approval and change ledger."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does SyncVerse complement teams already using Claude Code or Cursor?",
+          "answer": "Yes. SyncVerse is designed as a complement, not a lock-in replacement. Teams new to AI connect commercial or local LLMs directly (Path A), while teams already using coding agents integrate via MCP/A2A for independent QA, AI DBA checks, and segregated approval gates (Path B)."
+        },
+        {
+          "question": "Can the person who wrote a change approve and push it to production alone?",
+          "answer": "No. System-enforced Segregation of Duties blocks author self-approval, requires role-based diff review, and captures snapshots for immediate rollback."
+        },
+        {
+          "question": "Are on-premise deployment and Source Code Escrow supported?",
+          "answer": "Yes. SyncVerse Suite offers Standard (subscription), Professional (perpetual + annual MA), and Enterprise (air-gapped + A2A + Source Code Escrow) editions, with paid PoC fees 100% credited upon contract."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "Super Admin",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Full access to dashboards, final approvals, and all administrative menus."
+        },
+        {
+          "roleTitle": "Service Planner",
+          "accountId": "sync_planner",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Experience requirement intake and planning-stage review and approval workflows."
+        },
+        {
+          "roleTitle": "Tech Lead",
+          "accountId": "sync_techlead",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Sign in with technical review and before/after diff approval permissions."
+        },
+        {
+          "roleTitle": "QA Specialist",
+          "accountId": "sync_qa",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Explore test result verification and quality review approval stages."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "verse-app",
+          "label": "Unified Workspace",
+          "description": "Primary workspace where planners, developers, QA, and operators collaborate on requirements, reviews, and approvals.",
+          "badgeText": "verse-app.empasy.io",
+          "cloudUrl": "https://verse-app.empasy.io",
+          "buttonLabel": "Open Workspace",
+          "isPrimary": true,
+          "isDownload": false
+        },
+        {
+          "id": "verse-studio",
+          "label": "Code Studio",
+          "description": "Dedicated code workspace for editing, verifying, and opening PRs on branches created from workspace conversations.",
+          "badgeText": "verse-studio.empasy.io",
+          "cloudUrl": "https://verse-studio.empasy.io",
+          "buttonLabel": "Open Studio",
+          "isPrimary": false,
+          "isDownload": false
+        },
+        {
+          "id": "verse-admin",
+          "label": "System Admin Console",
+          "description": "Administrative console for monitoring agents, reviewing approval histories, and managing permissions and policies.",
+          "badgeText": "verse-admin.empasy.io",
+          "cloudUrl": "https://verse-admin.empasy.io",
+          "buttonLabel": "Open Admin Console",
+          "isPrimary": false,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-eta",
+      "name": "SyncETA",
+      "subtitle": "Patented AI Test Automation · No-Code Web & Real-Device (Android/iOS) QA",
+      "englishRoleBadge": "SyncVerse Suite Core · AI Test Automation & No-Code Web E2E QA",
+      "category": "flagship",
+      "tierBadge": "Core Solution",
+      "subdomain": "eta.empasy.io",
+      "repoPath": "sync-eta",
+      "canonicalApiPrefix": "/api/v1/eta",
+      "docUrl": "https://doc.empasy.com/en/synceta/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncETA_Proposal.pdf",
+      "demoMode": "hybrid",
+      "downloadAssets": [
+        {
+          "id": "sync-eta-official-download",
+          "label": "SyncETA Desktop App Download (Official Empasy)",
+          "versionBadge": "Windows · macOS",
+          "platformBadge": "Official empasy.io Page",
+          "description": "Download the SyncETA desktop app to record browser actions, convert Excel test sheets, run full link and design audits, and re-verify bugs in one click.",
+          "downloadUrl": "https://empasy.io/en/download_eta.html",
+          "buttonLabel": "Download SyncETA",
+          "isDirectDownload": false,
+          "isPrimary": true
+        }
+      ],
+      "iconBoxClass": "agent-icon-eta",
+      "faIconClass": "fas fa-vial",
+      "techTags": [],
+      "summary": "Backed by Registered Patent No. 10-2979038 (June 2026) and 7,000+ multilingual URL field validation: zero additional LLM token fees on confirmed regression runs, 3-model AI majority cross-verification, real Android/iOS device Vision AI testing, URL-tailored quality audits, and security keypad adapters.",
+      "coreCapabilities": [
+        "Registered Patent No. 10-2979038 · 7,000+ Multilingual URL Proof",
+        "Zero Extra LLM Fee on Confirmed Regression · 3-AI Majority Vote",
+        "Real Android/iOS Vision AI · Security Keypad · One-Click Recheck"
+      ],
+      "vsLegacyTitle": "Traditional Manual QA",
+      "vsLegacyPoints": [
+        "Time limits force teams to manually check only one or two of hundreds of regional/product pages, while minor layout changes break scripts.",
+        "Virtual security keypads and global cookie popups halt automation, leaving subtle text overlaps and broken 404 links to manual eye checks.",
+        "Unchecked areas risk slipping through as passed, and every bug requires manual spreadsheet screenshots and full manual re-execution after fixes."
+      ],
+      "vsAgentTitle": "With SyncETA",
+      "vsAgentPoints": [
+        "Built on Registered Patent No. 10-2979038 and validated across 7,000+ multilingual URLs; once stabilized, recurring regression suites run deterministically with zero extra LLM token cost.",
+        "3-model AI majority cross-verification minimizes false positives while routing ambiguous screens to an explicit [Needs Review] queue with full screenshots.",
+        "Covers both web (security virtual keypad adapters, cookie banner bypass, URL-tailored quality audits) and real Android/iOS devices via Vision AI, plus Bug Kanban [Verify Now] rechecks."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "Patented Action Recorder & Security Keypad Adapters",
+          "description": "Built on Registered Patent No. 10-2979038 to record clicks and inputs into reusable blocks, handling financial virtual security keypads, global cookie banners, and PII masking."
+        },
+        {
+          "badgeNo": "02",
+          "title": "Zero Extra LLM Cost on Regression & 3-AI Majority Vote",
+          "description": "Confirmed regression tests execute repeatedly without extra LLM API billing, while visual assertions use 3-model AI majority voting to curb false alarms."
+        },
+        {
+          "badgeNo": "03",
+          "title": "Real Android & iOS Device Vision AI Testing",
+          "description": "Inspect and drive physical Android and iOS devices directly with Vision AI—verifying real mobile app flows without brittle element selectors."
+        },
+        {
+          "badgeNo": "04",
+          "title": "7,000+ URL Proven Crawl & URL-Tailored Quality Audit",
+          "description": "Detect 404 sub-links, overlapping text, blank regions, and broken media with just a URL—proven at scale on 7,000+ multilingual enterprise pages."
+        },
+        {
+          "badgeNo": "05",
+          "title": "Bug Kanban & [Verify Now] Instant Recheck",
+          "description": "Auto-file deduplicated defect tickets with failure videos and screenshots, then re-verify fixed issues in one click via [Verify Now]."
+        },
+        {
+          "badgeNo": "06",
+          "title": "Explicit [Needs Review] Queue & CI/CD Scheduler",
+          "description": "Only verified checks pass; uncertain cases are isolated for quick human confirmation, with nightly schedules and Jira, Jenkins, GitHub Actions, and Slack integrations."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "Prepare Check Scenarios",
+          "description": "Record browser actions or convert existing Excel sheets and one-line prompts, then pre-validate against sample URLs to prevent brittle tests."
+        },
+        {
+          "stepNo": 2,
+          "title": "Auto-Execute & Classify Screens",
+          "description": "Launch real browsers to audit sub-links and layout overlaps, relocate shifted buttons automatically, and classify results into Pass, Defect, or [Needs Review]."
+        },
+        {
+          "stepNo": 3,
+          "title": "Track Defects & One-Click Recheck",
+          "description": "Review failure videos, plain-language causes, and screenshot-attached Kanban tickets, then verify fixes immediately with the [Check Now] button."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can non-developer QA staff or service operators use SyncETA immediately?",
+          "answer": "Yes. Anyone can record everyday browser clicks, upload existing Excel/CSV test sheets, or run one-line prompts like checking sub-links and layout overlaps without writing test code."
+        },
+        {
+          "question": "Does it keep working when virtual security keypads or global cookie banners appear?",
+          "answer": "Yes. SyncETA recognizes financial virtual security keypads, automatically closes global cookie consent popups, and masks sensitive personal information in recordings and captures."
+        },
+        {
+          "question": "How can we verify actual ROI before full adoption?",
+          "answer": "Multi-page sampling, scenario-free link and overlap audits, keypad/cookie handling, screenshot-attached Kanban tickets, and one-click [Check Now] re-verification can be verified immediately upon deployment. Time savings and pre-release defect counts are measured directly during a 2–4 week pilot on one live site."
+        },
+        {
+          "question": "Can we apply SyncETA to live websites and closed intranet systems?",
+          "answer": "Yes. You can test existing websites without modifying application code, and run locally via the desktop app or on-premise server for VPN and air-gapped intranet systems."
+        },
+        {
+          "question": "Does SyncETA integrate with Jira, Jenkins, GitHub Actions, and Slack?",
+          "answer": "Yes. Alongside its built-in Bug Kanban board, SyncETA connects with Jira issue tracking, Jenkins and GitHub Actions deployment pipelines, and Slack or email alerts."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "Web Console Admin",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Full access to test dashboards, recovery logs, and visual audit reports."
+        },
+        {
+          "roleTitle": "QA Lead Reviewer",
+          "accountId": "qalead",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Focused on execution history review, defect triage, and re-verification workflows."
+        },
+        {
+          "roleTitle": "Desktop App Sync Account",
+          "accountId": "admin@empasy.com",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Sign in from the SyncETA desktop app to synchronize recorded scenarios and reports."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "eta-download",
+          "label": "SyncETA Desktop App Download",
+          "badgeText": "empasy.io/en/download_eta.html",
+          "cloudUrl": "https://empasy.io/en/download_eta.html",
+          "buttonLabel": "Open Download Page",
+          "isPrimary": true,
+          "isDownload": true
+        },
+        {
+          "id": "eta-proposal",
+          "label": "SyncETA Product Brochure PDF",
+          "badgeText": "SyncETA_Proposal.pdf",
+          "cloudUrl": "https://empasy.io/downloads/proposals/SyncETA_Proposal.pdf",
+          "buttonLabel": "Open Brochure PDF",
+          "isPrimary": false,
+          "isDownload": true
+        },
+        {
+          "id": "eta-admin",
+          "label": "Unified Web Management Console (Live Demo)",
+          "badgeText": "eta-admin.empasy.io",
+          "cloudUrl": "https://eta-admin.empasy.io",
+          "buttonLabel": "Try Web Console",
+          "isPrimary": false,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-llm",
+      "name": "SyncLLM",
+      "subtitle": "0% AI Broker Fee · Reversible PII Restoration · 2026 AI Basic Act Gateway",
+      "englishRoleBadge": "SyncVerse Suite Core · Enterprise AI Cost & Privacy",
+      "category": "flagship",
+      "tierBadge": "Core Solution",
+      "subdomain": "llm.empasy.io",
+      "repoPath": "sync-llm",
+      "canonicalApiPrefix": "/api/v1/llm",
+      "docUrl": "https://doc.empasy.com/en/syncllm/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncLLM_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-llm",
+      "faIconClass": "fas fa-microchip",
+      "techTags": [],
+      "summary": "Route commercial and local LLMs with 0% AI brokerage markup (direct provider cost), reversible PII tokenization & response restoration, department budget hard-caps, CPU lightweight security filters (zero extra GPU) & AI red-teaming, and 2026 AI Basic Act tamper-evident audit ledgers.",
+      "coreCapabilities": [
+        "0% AI Broker Fee · Department Budget Hard-Caps & Cache Reuse",
+        "Reversible PII Restoration & CPU Security Filter (Zero Extra GPU)",
+        "2026 AI Basic Act Integrity Audit Ledger & AI Red-Teaming"
+      ],
+      "vsLegacyTitle": "Fragmented AI Integration",
+      "vsLegacyPoints": [
+        "Departments issue separate AI service accounts, making total spending and departmental attribution opaque.",
+        "Customer phone numbers, IDs, or confidential details typed by staff risk being sent directly to external providers.",
+        "An outage or slowdown at one AI vendor immediately stalls connected internal workflows."
+      ],
+      "vsAgentTitle": "With SyncLLM",
+      "vsAgentPoints": [
+        "Connect OpenAI, Claude, Gemini, and on-prem LLMs at 0% brokerage markup while enforcing per-department budget caps and semantic cache reuse.",
+        "Replace sensitive fields with reversible tokens before external dispatch and seamlessly restore original context on response for authorized users.",
+        "Run prompt-injection and leak defenses on lightweight CPU models (zero GPU server needed), conduct built-in AI red-teaming, and maintain 2026 AI Basic Act audit ledgers."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "0% AI Broker Fee, Budget Caps & Cache Reuse",
+          "description": "Zero markup on LLM token usage—connect direct API keys or local models while enforcing department spending caps and semantic cache savings."
+        },
+        {
+          "badgeNo": "02",
+          "title": "Reversible PII Restoration & CPU Security Filter (Zero GPU)",
+          "description": "Mask IDs, phone numbers, and accounts with reversible tokens before external calls and restore them internally, guarded by CPU-only lightweight security filters."
+        },
+        {
+          "badgeNo": "03",
+          "title": "2026 AI Basic Act Audit Ledger, Red-Teaming & Auto Failover",
+          "description": "Keep tamper-evident compliance logs aligned with Korea's 2026 AI Basic Act, run automated AI red-team probes, and fail over smoothly to backup models."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "Connect Active AI Providers",
+          "description": "Register commercial AI accounts or private internal model servers in the management console."
+        },
+        {
+          "stepNo": 2,
+          "title": "Set Budget Caps & Privacy Rules",
+          "description": "Define monthly department quotas, backup model priorities, and sensitive patterns to mask automatically."
+        },
+        {
+          "stepNo": 3,
+          "title": "Monitor Usage, Savings & Masking",
+          "description": "Track per-model spend trends, similar-query savings, and masking audit trails continuously on the dashboard."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does SyncLLM charge any brokerage markup on top of AI provider fees?",
+          "answer": "No—AI brokerage fee is 0%. You connect your own provider keys or on-prem local LLMs at direct cost while cutting spend through semantic caching and department budget caps."
+        },
+        {
+          "question": "Does PII masking break readability in the AI's final answer?",
+          "answer": "No. SyncLLM uses reversible tokenization: external models see only anonymized placeholders, and the gateway restores original values safely inside your network for authorized users."
+        },
+        {
+          "question": "Do we need dedicated GPU servers for security filtering or AI Basic Act auditing?",
+          "answer": "No extra GPU is required. Security guardrails run on lightweight CPU filters, and every call, block, and approval is recorded in a tamper-evident audit ledger for 2026 AI Basic Act readiness."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "AI Gateway Admin",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Full access to cost dashboards, provider connections, budget caps, and privacy masking logs."
+        },
+        {
+          "roleTitle": "AI Operations Manager",
+          "accountId": "emp_manager",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Focus on daily usage trends and request audit log inspection."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "llm-admin",
+          "label": "Enterprise AI Management Console",
+          "badgeText": "llm-admin.empasy.io",
+          "cloudUrl": "https://llm-admin.empasy.io",
+          "buttonLabel": "Open Admin Console",
+          "isPrimary": true,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-apim",
+      "name": "SyncAPIM",
+      "subtitle": "Zero Code Changes · Server Traffic Map · Pre-Verified Zero-Downtime Patching",
+      "englishRoleBadge": "SyncVerse Suite Core · Integration Discovery & Security",
+      "category": "flagship",
+      "tierBadge": "Core Solution",
+      "subdomain": "apim.empasy.io",
+      "repoPath": "sync-apim",
+      "canonicalApiPrefix": "/api/v1/apim",
+      "docUrl": "https://doc.empasy.com/en/syncapim/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncAPIM_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-apim",
+      "faIconClass": "fas fa-shield-alt",
+      "techTags": [],
+      "summary": "Discover shadow APIs and visualize inter-server traffic maps across security zones with zero code or TLS certificate changes (eBPF or proxy), deploy zero-downtime virtual patches pre-validated against real traffic to prevent false positives, run CPU AI anomaly detection (zero GPU), and publish a developer portal.",
+      "coreCapabilities": [
+        "Zero Code/Cert Changes (eBPF/Proxy) & Server Traffic Topology Map",
+        "Zero-Downtime Virtual Patching Pre-Verified Against Real Traffic",
+        "CPU AI Anomaly Detection (Zero GPU) & Developer Portal"
+      ],
+      "vsLegacyTitle": "Traditional Integration Security",
+      "vsLegacyPoints": [
+        "Temporary or undocumented endpoints opened during development linger unnoticed, creating security blind spots.",
+        "Sensitive customer fields accidentally included in responses go undetected when specs fall out of date.",
+        "Investigating attack attempts requires sifting slowly through fragmented raw server logs."
+      ],
+      "vsAgentTitle": "With SyncAPIM",
+      "vsAgentPoints": [
+        "Auto-discover undocumented shadow APIs and visualize inter-server traffic maps by security zone without modifying a single line of app code or TLS certificates (eBPF or proxy).",
+        "Pre-validate every blocking rule and virtual patch against live normal traffic before enforcement so zero-downtime protection never breaks legitimate requests.",
+        "Detect anomalous calls on lightweight CPU AI models (zero GPU investment) and offer an integrated developer portal for API catalogs and key issuance."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "Zero Code Changes (eBPF/Proxy) & Server Traffic Map",
+          "description": "Capture live traffic without touching app code or certificates to catalog hidden APIs and map server-to-server dependencies across security zones."
+        },
+        {
+          "badgeNo": "02",
+          "title": "False-Positive Pre-Verification & Zero-Downtime Virtual Patching",
+          "description": "Simulate candidate blocking rules against real normal traffic before activation, then apply zero-downtime virtual patches and flag unmapped sensitive response fields."
+        },
+        {
+          "badgeNo": "03",
+          "title": "CPU AI Anomaly Detection (Zero GPU) & Developer Portal",
+          "description": "Run lightweight CPU-based anomaly detection without costly GPU servers, paired with a self-service developer portal for internal and partner teams."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "Attach Traffic Inspection",
+          "description": "Connect inline or via zero-impact mirrored inspection to start building an accurate live endpoint inventory."
+        },
+        {
+          "stepNo": 2,
+          "title": "Diagnose Shadow Routes & Exposure",
+          "description": "Prioritize undocumented endpoints and responses carrying unapproved sensitive fields automatically."
+        },
+        {
+          "stepNo": 3,
+          "title": "Enforce Blocking, Masking & Audits",
+          "description": "Apply blocking and field-masking policies to verified threat patterns while recording full governance trails."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will placing SyncAPIM in front of live services slow down response times?",
+          "answer": "You can begin with zero-impact mirrored inspection to map risks safely, then switch only critical routes to active blocking mode."
+        },
+        {
+          "question": "How does SyncAPIM differ from conventional web firewalls?",
+          "answer": "While traditional firewalls focus on known signature blocking, SyncAPIM specializes in integration security—automatic endpoint inventory, spec drift auditing, and response-level sensitive-data detection. See doc.empasy.com/en/syncapim/ for technical specs."
+        },
+        {
+          "question": "What is the benefit of pairing SyncAPIM with SyncWatch?",
+          "answer": "When SyncWatch organizes newly disclosed vulnerabilities, SyncAPIM lets your team apply corresponding inspection and blocking rules much faster."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "Integration Security Admin",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Full access to endpoint inventories, spec drift audits, threat events, and blocking policies."
+        },
+        {
+          "roleTitle": "SecOps Analyst",
+          "accountId": "secops",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Focus on live threat detection events and incident response views."
+        },
+        {
+          "roleTitle": "Integration Architect",
+          "accountId": "apidev",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Focus on endpoint catalogs and specification drift verification views."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "apim-admin",
+          "label": "Integration Security Console",
+          "badgeText": "apim-admin.empasy.io",
+          "cloudUrl": "https://apim-admin.empasy.io",
+          "buttonLabel": "Open Admin Console",
+          "isPrimary": true,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-boot",
+      "name": "SyncBoot",
+      "subtitle": "50+ Enterprise SI Kits · Zero-Redeploy RBAC & Encryption · Executive Data Portal",
+      "englishRoleBadge": "SyncVerse Suite Core · Enterprise Back-Office & AI Operations Core",
+      "category": "flagship",
+      "tierBadge": "Core Solution",
+      "subdomain": "boot.empasy.io",
+      "repoPath": "sync-boot",
+      "canonicalApiPrefix": "/api/v1/boot",
+      "docUrl": "https://doc.empasy.com/en/syncboot/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncBoot_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-boot",
+      "faIconClass": "fas fa-server",
+      "techTags": [],
+      "summary": "An enterprise back-office foundation featuring 50+ Korean-style SI kits out of the box, zero-redeploy menu/button RBAC and field encryption, department row-level data isolation, an 18+ KPI natural-language executive portal, and an AI system operations assistant.",
+      "coreCapabilities": [
+        "50+ Enterprise SI Kits & Zero-Redeploy RBAC / Encryption",
+        "Department Row-Level Data Isolation & Audit Trail",
+        "18+ KPI Natural-Language Executive Portal & AI Ops Assistant"
+      ],
+      "vsLegacyTitle": "Traditional Back-Office Builds",
+      "vsLegacyPoints": [
+        "Every new internal project re-implements sign-in, org trees, role-based menu permissions, and audit logs from scratch.",
+        "Adding a menu item or adjusting access permissions requires code changes and redeployment.",
+        "Inconsistent layouts across departmental systems increase onboarding friction and maintenance costs."
+      ],
+      "vsAgentTitle": "With SyncBoot",
+      "vsAgentPoints": [
+        "Launch immediately with 50+ field-tested enterprise SI kits covering org charts, multi-step e-approvals, shared codes, notifications, and Excel workflows.",
+        "Update menu/button permissions and sensitive-column encryption live from the admin UI with zero code redeploy, backed by department row-level data isolation.",
+        "Empower managers with an 18+ metric natural-language executive data portal and an AI system operations assistant for configuration and health checks."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "50+ Enterprise SI Kits & Zero-Redeploy RBAC / Encryption",
+          "description": "Reuse ready-made approval, org-tree, reporting, and code-management kits while toggling menu/button permissions and PII column encryption without redeploying."
+        },
+        {
+          "badgeNo": "02",
+          "title": "Department Row-Level Data Isolation & Audit Trail",
+          "description": "Automatically scope visible rows by each signed-in user's department and role on shared screens, recording every query and mutation for audits."
+        },
+        {
+          "badgeNo": "03",
+          "title": "18+ KPI Natural-Language Executive Portal & AI Ops Assistant",
+          "description": "Query 18+ executive and operational metrics in plain language and troubleshoot permissions or batch jobs with the built-in AI operations assistant."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "Register Org & Role Structure",
+          "description": "Import departments and job roles and configure the baseline menu hierarchy."
+        },
+        {
+          "stepNo": 2,
+          "title": "Attach Business Screens & Approval Flows",
+          "description": "Place custom business screens and electronic approval forms into the standardized workspace layout."
+        },
+        {
+          "stepNo": 3,
+          "title": "Operate Permissions & Review Audits",
+          "description": "Adjust access immediately during reorganizations or staff transfers while tracking complete change logs."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can SyncBoot integrate with our existing corporate accounts or HR directory?",
+          "answer": "Yes. It supports integration with existing groupware, enterprise authentication systems, and HR organization trees without duplicate account upkeep."
+        },
+        {
+          "question": "Does adopting SyncBoot make it easy to add other Empasy modules later?",
+          "answer": "Yes. Empasy modules share the same core foundation and permission structure, allowing seamless expansion without separate sign-ins or inconsistent UI."
+        },
+        {
+          "question": "Can we build custom business screens unique to our organization?",
+          "answer": "Yes. SyncBoot is an extensible enterprise foundation rather than a closed package, making it straightforward to add bespoke workflows."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "Super Admin",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Full access to user/department permissions, e-approvals, reports, and activity audit logs."
+        },
+        {
+          "roleTitle": "Operations Manager",
+          "accountId": "emp_manager",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Sign in as a department manager to verify role-scoped menu visibility."
+        },
+        {
+          "roleTitle": "Security Auditor",
+          "accountId": "emp_auditor",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Inspect activity audit logs and security review menus."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "boot-admin",
+          "label": "Internal Admin System Console",
+          "badgeText": "boot-admin.empasy.io",
+          "cloudUrl": "https://boot-admin.empasy.io",
+          "buttonLabel": "Open Admin Console",
+          "isPrimary": true,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-cms",
+      "name": "SyncCMS",
+      "subtitle": "No-Code Visual Builder · AI Fact-Check · Auto A/B · SEO & GEO Readiness",
+      "englishRoleBadge": "SyncVerse Suite Core · Website & Multilingual CMS",
+      "category": "flagship",
+      "tierBadge": "Core Solution",
+      "subdomain": "cms.empasy.io",
+      "repoPath": "sync-cms",
+      "canonicalApiPrefix": "/api/v1/cms",
+      "docUrl": "https://doc.empasy.com/en/synccms/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncCMS_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-cms",
+      "faIconClass": "fas fa-layer-group",
+      "techTags": [],
+      "summary": "Build pages rapidly with a no-code visual builder and AI widgets, verify claims via sentence-level AI fact-checking, run automatic A/B copy experiments, pre-audit SEO & GEO (AI answer citation), approve via paragraph diff with one-click rollback, and translate KO/EN/JA using your glossary.",
+      "coreCapabilities": [
+        "No-Code Visual Builder · AI Widgets & Auto A/B Copy Testing",
+        "Sentence-Level AI Fact-Check & SEO / GEO Pre-Publish Audit",
+        "Paragraph Diff Approval, Instant Rollback & KO/EN/JA Glossary"
+      ],
+      "vsLegacyTitle": "Traditional Website Operations",
+      "vsLegacyPoints": [
+        "Separate websites per brand or region force teams to apply identical copy updates manually across multiple portals.",
+        "Review and sign-off via email or chat make it easy to lose track of final approved drafts.",
+        "Missing search metadata or image alt text frequently slip past manual pre-publish checks."
+      ],
+      "vsAgentTitle": "With SyncCMS",
+      "vsAgentPoints": [
+        "Assemble and update pages without developers using the no-code visual builder and AI widgets, then test messaging impact via automatic A/B copy experiments.",
+        "Run sentence-level AI fact-checks alongside SEO, GEO (generative AI citation readiness), accessibility, and sensitive-info audits before publishing.",
+        "Review edits side-by-side via paragraph diff approval with instant rollback, and localize consistently into Korean, English, and Japanese using your corporate glossary."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "No-Code Visual Builder, AI Widgets & Auto A/B Testing",
+          "description": "Design landing and brand pages with drag-and-drop visual blocks and AI widgets, and run automated A/B copy tests to improve engagement."
+        },
+        {
+          "badgeNo": "02",
+          "title": "Sentence-Level AI Fact-Check & SEO / GEO Pre-Audit",
+          "description": "Cross-check facts and figures sentence by sentence while auditing SEO metadata, GEO AI-answer citation readiness, and accessibility before go-live."
+        },
+        {
+          "badgeNo": "03",
+          "title": "Paragraph Diff Approval, Rollback & KO/EN/JA Glossary",
+          "description": "Inspect exact paragraph diffs before publishing, revert in one click if needed, and keep Korean, English, and Japanese translations faithful to your glossary."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "Author & Prepare Drafts",
+          "description": "Write announcements, blogs, and landing pages in the editor with images and search summaries."
+        },
+        {
+          "stepNo": 2,
+          "title": "Quality Check & Localization",
+          "description": "Review pre-publish SEO and accessibility checks alongside glossary-guided multilingual drafts."
+        },
+        {
+          "stepNo": 3,
+          "title": "Approve & Publish Safely",
+          "description": "Publish immediately or on schedule after owner approval, with previous versions archived for quick rollback."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can we manage multiple brand sites and overseas regional websites together?",
+          "answer": "Yes. One management console separates menus, access permissions, and localized versions per site."
+        },
+        {
+          "question": "Can our team edit and review translated copy before it goes live?",
+          "answer": "Yes. AI translation drafts pass through human review, editing, and approval by designated editors before publishing."
+        },
+        {
+          "question": "Can we keep our existing website design and adopt only content management?",
+          "answer": "Yes. SyncCMS can power authoring, publishing, and localization behind your existing website design."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "Content Super Admin",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Full permissions for site administration, publishing approval, quality audits, and localization."
+        },
+        {
+          "roleTitle": "Editor & Publisher",
+          "accountId": "editor",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Review drafts and complete final publishing approval workflows."
+        },
+        {
+          "roleTitle": "Content Author",
+          "accountId": "writer",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Experience drafting articles and submitting them for editorial review."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "cms-admin",
+          "label": "Content Management Console",
+          "badgeText": "cms-admin.empasy.io",
+          "cloudUrl": "https://cms-admin.empasy.io",
+          "buttonLabel": "Open Admin Console",
+          "isPrimary": true,
+          "isDownload": false
+        },
+        {
+          "id": "cms-app",
+          "label": "Published Website Preview",
+          "badgeText": "cms-app.empasy.io",
+          "cloudUrl": "https://cms-app.empasy.io",
+          "buttonLabel": "Open Website",
+          "isPrimary": false,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-insight",
+      "name": "SyncInsight",
+      "subtitle": "Zero-Copy HWPX/PDF, CSV/Parquet & DB Analytics With Transparent SQL Proof",
+      "englishRoleBadge": "SyncVerse Suite Data & AI Module · Integrated in SyncVerse",
+      "category": "data-ai",
+      "tierBadge": "Extension Module",
+      "integrationBadge": "In SyncVerse",
+      "subdomain": "insight.empasy.io",
+      "repoPath": "sync-insight",
+      "canonicalApiPrefix": "/api/v1/insight",
+      "docUrl": "https://doc.empasy.com/en/syncinsight/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncInsight_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-insight",
+      "faIconClass": "fas fa-chart-line",
+      "techTags": [],
+      "summary": "Cross-analyze Korean HWPX/PDF documents, large CSV/Parquet files, and live corporate databases without duplicating source data—showing generated SQL and citations transparently, enforced by read-only validation, department ACL isolation, 1-sentence custom analysts, and anomaly alerts.",
+      "coreCapabilities": [
+        "Zero-Copy HWPX/PDF, Large CSV/Parquet & DB Cross-Analysis",
+        "Transparent SQL & Source Proof · Read-Only & Department ACL",
+        "1-Sentence Custom Analyst Assistant & Anomaly Monitoring"
+      ],
+      "vsLegacyTitle": "Traditional Data Lookup",
+      "vsLegacyPoints": [
+        "Checking any filter missing from fixed dashboards requires waiting days for engineering or data teams to pull extracts.",
+        "Non-technical staff struggle with query syntax and end up merging spreadsheet exports manually.",
+        "It is hard to verify which source tables and calculations produced a reported KPI number."
+      ],
+      "vsAgentTitle": "With SyncInsight",
+      "vsAgentPoints": [
+        "Analyze HWPX/PDF documents alongside large CSV/Parquet datasets and enterprise databases in plain language without copying raw data to external silos.",
+        "Enforce read-only query validation and department ACL permissions while exposing every generated SQL query and source citation for full verification.",
+        "Spin up role-specific analytics assistants with a single sentence and monitor KPI anomalies automatically with narrative root-cause briefs."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "Zero-Copy HWPX/PDF, Large File & DB Cross-Analysis",
+          "description": "Query Korean HWPX/PDF reports, large CSV/Parquet tables, and live relational DBs together without duplicating source repositories."
+        },
+        {
+          "badgeNo": "02",
+          "title": "Transparent SQL/Source Proof & Read-Only Dept ACL",
+          "description": "Display exact executed SQL and lineage beside every chart while blocking write statements and isolating rows via department ACL rules."
+        },
+        {
+          "badgeNo": "03",
+          "title": "1-Sentence Custom Analyst & Automated Anomaly Alerts",
+          "description": "Create tailored departmental analysis assistants from a single prompt and detect sudden metric shifts automatically with summary reports."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "Connect Read-Only Data Sources",
+          "description": "Safely link operational replicas or analytics databases with strict read-only permissions."
+        },
+        {
+          "stepNo": 2,
+          "title": "Ask Questions in Plain Language",
+          "description": "Type sales, order, or operations questions directly or start from curated recommended prompts."
+        },
+        {
+          "stepNo": 3,
+          "title": "Verify Charts, Evidence & Share",
+          "description": "Inspect generated tables, charts, and query logic, then share findings directly into reports or meetings."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Could a mistaken prompt alter or delete our production data?",
+          "answer": "No. SyncInsight enforces strict read-only querying and blocks any data-modifying or destructive commands at execution time."
+        },
+        {
+          "question": "How can we verify that AI-generated figures are accurate?",
+          "answer": "Alongside every chart, SyncInsight displays the exact underlying query conditions and raw result rows so owners can verify results directly."
+        },
+        {
+          "question": "Can we keep internal business data from leaving our network to external AI services?",
+          "answer": "Yes. You can deploy on-premises or combine SyncInsight with SyncLLM sensitive-data masking to prevent external data exposure."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "Super Admin (Unified)",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Access all SyncInsight menus inside SyncVerse, including Data Q&A, Reports, Data Flow, and Connected DBs."
+        },
+        {
+          "roleTitle": "Analytics & Planning Specialist",
+          "accountId": "sync_planner",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Explore conversational querying, summary research reports, and data lineage maps (excluding DB settings)."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "insight-workbench",
+          "label": "SyncVerse Integrated Analytics Console",
+          "description": "Access Data Q&A, summary reports, data lineage, and connected DBs directly from the [Data Analytics] menu inside SyncVerse Admin Console.",
+          "badgeText": "verse-admin.empasy.io/analytics/nl2sql",
+          "cloudUrl": "https://verse-admin.empasy.io/analytics/nl2sql",
+          "buttonLabel": "Open Analytics",
+          "isPrimary": true,
+          "isDownload": false
+        },
+        {
+          "id": "insight-workspace-nl2sql",
+          "label": "SyncVerse Unified Workspace Data Q&A",
+          "description": "Run the same conversational data queries directly inside the SyncVerse Unified Workspace.",
+          "badgeText": "verse-app.empasy.io/knowledge/nl2sql",
+          "cloudUrl": "https://verse-app.empasy.io/knowledge/nl2sql",
+          "buttonLabel": "Query in Workspace",
+          "isPrimary": false,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-crawl",
+      "name": "SyncCrawl",
+      "subtitle": "Learn Once With AI → Fixed-Cost API Crawl · Self-Healing · Web-to-RAG",
+      "englishRoleBadge": "SyncVerse Suite Data & AI Module · Automated Web Data Collection",
+      "category": "data-ai",
+      "tierBadge": "Extension Module",
+      "subdomain": "crawl.empasy.io",
+      "repoPath": "sync-crawl",
+      "canonicalApiPrefix": "/api/v1/crawl",
+      "docUrl": "https://doc.empasy.com/en/synccrawl/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncCrawl_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-crawl",
+      "faIconClass": "fas fa-spider",
+      "techTags": [],
+      "summary": "Use AI once to learn target page structure, then execute recurring harvests via fixed-cost deterministic APIs (zero recurring AI billing); includes sample-verified self-healing, failure browser recordings, clean Markdown Web-to-RAG pipelines, and remote auth handoff.",
+      "coreCapabilities": [
+        "Learn Once With AI → Fixed-Cost API Crawl (Zero Repeat AI Fee)",
+        "Sample-Verified Self-Healing & Failure Browser Video Recordings",
+        "Clean Markdown Web-to-RAG & Remote Auth Handoff"
+      ],
+      "vsLegacyTitle": "Traditional Web Scraping",
+      "vsLegacyPoints": [
+        "Minor HTML or menu changes on target websites break collection scripts, requiring repeated engineering fixes.",
+        "Raw collected pages mix ads, navigation boilerplate, and duplicates that take hours to clean before analysis.",
+        "Managing schedules, rate limits, and site access rules per job creates operational blind spots."
+      ],
+      "vsAgentTitle": "With SyncCrawl",
+      "vsAgentPoints": [
+        "AI learns the target layout once and generates a deterministic extractor so scheduled crawls run at fixed low cost with zero recurring LLM fees.",
+        "When a target site changes layout, self-healing candidate rules are validated on live samples before promotion—and failures save full browser video recordings.",
+        "Convert noisy web pages into clean Markdown ready for enterprise RAG while supporting remote human auth handoff and compliant rate limits."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "Learn Once With AI → Fixed-Cost API Harvesting",
+          "description": "Generate deterministic extraction rules from a single AI pass so recurring hourly or daily crawls run without repeating LLM token expenses."
+        },
+        {
+          "badgeNo": "02",
+          "title": "Sample-Verified Self-Healing & Failure Recordings",
+          "description": "Validate auto-healed extractors against sample pages before switching over, and inspect browser video recordings whenever a run fails."
+        },
+        {
+          "badgeNo": "03",
+          "title": "Clean Markdown Web-to-RAG & Remote Auth Handoff",
+          "description": "Strip ads and boilerplate into clean Markdown for enterprise RAG pipelines, with secure remote auth handoff for login-protected portals."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "Register Target Sites & Fields",
+          "description": "Enter public target URLs, desired fields such as title, price, or notice date, and collection frequency."
+        },
+        {
+          "stepNo": 2,
+          "title": "Automated Collection & Cleansing",
+          "description": "Fetch updates on schedule while removing ads, deduplicating records, and normalizing formats automatically."
+        },
+        {
+          "stepNo": 3,
+          "title": "Search, Export & Analyze Data",
+          "description": "Browse or export clean results directly or feed them into internal search and analytics tools."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can SyncCrawl respect target websites' collection rules and rate limits?",
+          "answer": "Yes. Compliance with website allowance policies and per-second request throttling are built in as default safety controls."
+        },
+        {
+          "question": "What formats are supported for collected outputs?",
+          "answer": "Outputs are stored as structured spreadsheets/tables and clean text documents, and connect smoothly to SyncInsight or internal databases."
+        },
+        {
+          "question": "Can it collect modern dynamic pages that load content live?",
+          "answer": "Yes. Real browser rendering support enables reliable collection from both static pages and dynamically loaded public web pages."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "Data Collection Admin",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Full access to collection dashboards, target site setup, and normalized document lookup."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "crawl-admin",
+          "label": "Data Collection Console",
+          "badgeText": "crawl-admin.empasy.io",
+          "cloudUrl": "https://crawl-admin.empasy.io",
+          "buttonLabel": "Open Admin Console",
+          "isPrimary": true,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-watch",
+      "name": "SyncWatch",
+      "subtitle": "Global & Offline Threat Feeds · SBOM Matching · 3-Way AI/API/Code Defense",
+      "englishRoleBadge": "SyncVerse Suite Security Module · Vulnerability & Rule Governance",
+      "category": "security",
+      "tierBadge": "Extension Module",
+      "subdomain": "watch.empasy.io",
+      "repoPath": "sync-watch",
+      "canonicalApiPrefix": "/api/v1/watch",
+      "docUrl": "https://doc.empasy.com/en/syncwatch/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncWatch_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-watch",
+      "faIconClass": "fas fa-shield-virus",
+      "techTags": [],
+      "summary": "Aggregate KISA, NVD, CISA, and air-gapped offline feeds, cross-match precisely against internal SBOMs, auto-translate advisories into 3-way defenses for AI (SyncLLM), API (SyncAPIM), and code (SyncVerse), and deploy via sample validation, 2-person signed approval, and 4-stage localized containment.",
+      "coreCapabilities": [
+        "KISA/NVD/CISA + Offline Feeds & Precision SBOM Matching",
+        "3-Way Auto Rule Generation: AI (SyncLLM) · API · Code",
+        "Sample Verification → 2-Person Signed Deploy → 4-Stage Isolation"
+      ],
+      "vsLegacyTitle": "Traditional Vulnerability Response",
+      "vsLegacyPoints": [
+        "Security staff manually check multiple domestic and global advisory portals every day to triage relevance.",
+        "Translating raw advisories into actionable pre-release checks or runtime blocking rules takes too long.",
+        "Compiling audit evidence showing when and how each vulnerability was addressed is tedious and error-prone."
+      ],
+      "vsAgentTitle": "With SyncWatch",
+      "vsAgentPoints": [
+        "Collect KISA, NVD, CISA, and offline air-gapped security feeds and cross-match against internal SBOMs to surface only truly affected assets.",
+        "Automatically translate verified threats into defense rules across three planes: AI gateway (SyncLLM), API protection (SyncAPIM), and code gates (SyncVerse).",
+        "Require attack/benign sample validation, 2-person approval with digital signatures before deployment, and 4-stage localized isolation on any anomaly."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "Global/Offline Threat Feeds & Precision SBOM Matching",
+          "description": "Ingest KISA, NVD, CISA, and offline air-gap bundles and cross-reference against internal SBOM inventories to eliminate alert fatigue."
+        },
+        {
+          "badgeNo": "02",
+          "title": "3-Way Defense Translation (AI · API · Code)",
+          "description": "Turn a single advisory into coordinated protection rules for SyncLLM prompt filters, SyncAPIM virtual patches, and SyncVerse code checks."
+        },
+        {
+          "badgeNo": "03",
+          "title": "Sample Validation, 2-Person Signed Deploy & 4-Stage Isolation",
+          "description": "Verify candidate rules against attack and normal samples, require dual-approver digital signatures, and isolate issues locally in 4 stages."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "Aggregate Latest Advisories",
+          "description": "Automatically pull new vulnerabilities and security bulletins from connected official sources on schedule."
+        },
+        {
+          "stepNo": 2,
+          "title": "Assess Impact & Draft Rules",
+          "description": "Filter issues relevant to your stack and prepare draft inspection and runtime defense rules."
+        },
+        {
+          "stepNo": 3,
+          "title": "Verify, Deploy & Record Evidence",
+          "description": "Apply rules after pre-testing and owner sign-off while archiving every action in the audit ledger."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Could generated rules accidentally block legitimate production traffic?",
+          "answer": "No. New rules are not deployed directly to production without validation; they pass pre-validation against benign and attack samples plus explicit owner approval."
+        },
+        {
+          "question": "Can we also register internal security assessment reports we received?",
+          "answer": "Yes. Internal assessment findings can be registered alongside public advisories and tracked through the same remediation workflow."
+        },
+        {
+          "question": "Can SyncWatch run standalone strictly for vulnerability monitoring?",
+          "answer": "Yes. Use SyncWatch standalone for intake, triage, and audit tracking, and connect SyncAPIM or SyncVerse later if needed."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "Security Super Admin",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Full access to advisory feeds, rule verification, and deployment history menus."
+        },
+        {
+          "roleTitle": "Security Analyst",
+          "accountId": "secops",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Focus on vulnerability ledger triage and inspection rule verification."
+        },
+        {
+          "roleTitle": "Security Auditor",
+          "accountId": "auditor",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Focus on remediation and rule rollout audit history screens."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "watch-admin",
+          "label": "Security Threat Management Console",
+          "badgeText": "watch-admin.empasy.io",
+          "cloudUrl": "https://watch-admin.empasy.io",
+          "buttonLabel": "Open Admin Console",
+          "isPrimary": true,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-shop",
+      "name": "SyncShop",
+      "subtitle": "9-Module MSA Direct Commerce · Margin Guard · Admin MD AI & Shopping AI",
+      "englishRoleBadge": "SyncVerse Suite Business Module · E-Commerce & Pricing Control",
+      "category": "operations",
+      "tierBadge": "Extension Module",
+      "subdomain": "shop.empasy.io",
+      "repoPath": "sync-shop",
+      "canonicalApiPrefix": "/api/v1/shop",
+      "docUrl": "https://doc.empasy.com/en/syncshop/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncShop_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-shop",
+      "faIconClass": "fas fa-shopping-bag",
+      "techTags": [],
+      "summary": "Own your customer and order data on a 9-module independent microservice (MSA) direct commerce stack featuring minimum-margin guards, one-click price snapshot rollback, Admin MD AI (catalog, reviews, slow stock, VIP targeting), and Shopper AI (3-line review summaries & live stock Q&A).",
+      "coreCapabilities": [
+        "9-Module Independent MSA Storefront & Full Data Ownership",
+        "Minimum-Margin Guard & One-Click Price Snapshot Rollback",
+        "Admin MD AI (Slow Stock/Targeting) & Shopper AI (3-Line Reviews)"
+      ],
+      "vsLegacyTitle": "Traditional Store Operations",
+      "vsLegacyPoints": [
+        "Calculating promotional discounts manually in spreadsheets often leads to accidental below-cost listings.",
+        "Reverting hundreds of SKUs back to regular prices after a campaign ends or a mistake occurs is tedious.",
+        "High promotional traffic slows down search, checkout, and admin operations simultaneously."
+      ],
+      "vsAgentTitle": "With SyncShop",
+      "vsAgentPoints": [
+        "Scale peak promotional traffic reliably on 9 independent microservices (gateway, auth, admin, portal, search, monitor, MCP, etc.) while retaining full ownership of customer and order data.",
+        "Block below-cost pricing errors with per-SKU minimum-margin guards and revert bulk promotional prices in one click using automatic snapshots.",
+        "Equip merchandisers with Admin MD AI (copy, review analytics, slow-moving stock, tier targeting) and shoppers with 3-line review summaries and real-time stock Q&A."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "9-Module Independent MSA & Full Data Ownership",
+          "description": "Run storefront, search, orders, and admin across 9 decoupled microservices without marketplace lock-in—owning 100% of your commerce data."
+        },
+        {
+          "badgeNo": "02",
+          "title": "Minimum-Margin Guard & Price Snapshot Rollback",
+          "description": "Validate every bulk price or flash-sale update against SKU cost and margin floors, and restore prior pricing in one click when campaigns end."
+        },
+        {
+          "badgeNo": "03",
+          "title": "Admin MD AI & Customer Shopping AI",
+          "description": "Boost merchandising with AI review insights, slow-stock promos, and segment targeting while helping shoppers via 3-line review summaries and live inventory Q&A."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "Check Target SKUs & Margin Rules",
+          "description": "Review target product groups, current inventory levels, and minimum margin thresholds before adjusting prices."
+        },
+        {
+          "stepNo": 2,
+          "title": "Snapshot Prices & Publish Campaign",
+          "description": "Save previous price records automatically and apply new pricing and promotions to approved items."
+        },
+        {
+          "stepNo": 3,
+          "title": "Verify Storefront & Restore Post-Sale",
+          "description": "Confirm live pricing on the buyer storefront and revert to saved prices once the campaign ends."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How does SyncShop prevent accidental below-cost bulk price changes?",
+          "answer": "Minimum margin rules configured per SKU automatically catch price updates falling below thresholds and flag them for review before going live."
+        },
+        {
+          "question": "Does it include the customer-facing storefront as well as the admin console?",
+          "answer": "Yes. Both the operations admin console and a responsive desktop/mobile buyer storefront are included and ready to try."
+        },
+        {
+          "question": "Can we adopt SyncShop standalone without other Empasy modules?",
+          "answer": "Yes. SyncShop runs completely standalone and can later connect with SyncCMS or SyncInsight whenever needed."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "Commerce Super Admin",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Full access to products, inventory, orders, coupons, and pricing governance in the admin console."
+        },
+        {
+          "roleTitle": "Merchandising Manager",
+          "accountId": "productAdmin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Focus on product registration, brands, pricing, and stock management menus."
+        },
+        {
+          "roleTitle": "Order & Fulfillment Lead",
+          "accountId": "orderAdmin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Focus on order lookup, shipment dispatch, and return/refund review screens."
+        },
+        {
+          "roleTitle": "Demo Shopper (Storefront)",
+          "accountId": "member",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Use on the customer storefront to test shopping cart and checkout flows."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "shop-admin",
+          "label": "E-Commerce Admin Console",
+          "badgeText": "shop-admin.empasy.io",
+          "cloudUrl": "https://shop-admin.empasy.io",
+          "buttonLabel": "Open Admin Console",
+          "isPrimary": true,
+          "isDownload": false
+        },
+        {
+          "id": "shop-app",
+          "label": "Customer Storefront",
+          "badgeText": "shop-app.empasy.io",
+          "cloudUrl": "https://shop-app.empasy.io",
+          "buttonLabel": "Open Storefront",
+          "isPrimary": false,
+          "isDownload": false
+        }
+      ]
+    },
+    {
+      "id": "sync-ops",
+      "name": "SyncOps",
+      "subtitle": "Dual-Rate Real-Time P&L · 90-Day Cashflow · AI Tax · Subcontract Compliance ERP",
+      "englishRoleBadge": "SyncVerse Suite Business Module · SI Project & P&L Operations",
+      "category": "operations",
+      "tierBadge": "Extension Module",
+      "subdomain": "ops.empasy.io",
+      "repoPath": "sync-ops",
+      "canonicalApiPrefix": "/api/v1/ops",
+      "docUrl": "https://doc.empasy.com/en/syncops/",
+      "proposalPdfUrl": "https://empasy.io/downloads/proposals/SyncOps_Proposal.pdf",
+      "demoMode": "live",
+      "downloadAssets": [],
+      "iconBoxClass": "agent-icon-ops",
+      "faIconClass": "fas fa-briefcase",
+      "techTags": [],
+      "summary": "Purpose-built for SI and R&D service firms: dual-rate real-time project P&L, 90-day cashflow forecasting, AI tax automation (corporate card journalizing, bank/Hometax reconciliation, VAT), KOSA staffing & bid profiles, and automated 15-day subcontract, 4-surety-bond, and e-research-note monitoring.",
+      "coreCapabilities": [
+        "Dual-Rate Real-Time Project P&L & 90-Day Cashflow Forecast",
+        "AI Tax (Corp Card Posting · Bank/Hometax Match · VAT)",
+        "KOSA Staffing/Bid Profiles & 15-Day Subcontract / 4-Bond Alerts"
+      ],
+      "vsLegacyTitle": "Traditional SI Operations",
+      "vsLegacyPoints": [
+        "Project staffing and actual costs live in disconnected spreadsheets, revealing margin erosion far too late.",
+        "Tracking bid, contract, advance-payment, and warranty bond expirations manually risks costly misses.",
+        "Lack of visibility into upcoming roll-offs delays resource allocation and bench planning decisions."
+      ],
+      "vsAgentTitle": "With SyncOps",
+      "vsAgentPoints": [
+        "Compare contract billing rates against actual labor costs in real time for every project while forecasting 90-day corporate cashflow automatically.",
+        "Automate corporate card accounting entries, bank-to-Hometax e-invoice reconciliation, and VAT preparation with built-in AI tax workflows.",
+        "Match KOSA-graded engineers, track M/M utilization and bid profiles, and monitor 15-day subcontract payment deadlines, 4 surety bonds, and electronic research notes."
+      ],
+      "richFeatures": [
+        {
+          "badgeNo": "01",
+          "title": "Dual-Rate Real-Time P&L & 90-Day Cashflow Forecast",
+          "description": "Track planned contract rates versus actual labor costs continuously to catch overrun risk early and project 90-day cash inflows and outflows."
+        },
+        {
+          "badgeNo": "02",
+          "title": "AI Tax (Corporate Card, Bank/Hometax Match & VAT)",
+          "description": "Automate corporate card account classification, cross-check bank statements against Hometax tax invoices, and prepare VAT summaries with less manual effort."
+        },
+        {
+          "badgeNo": "03",
+          "title": "KOSA Staffing/Bid Profiles & Legal Deadline Watch",
+          "description": "Manage KOSA-grade staffing Gantts and bid resumes alongside automated alerts for 15-day subcontract deadlines, 4 surety bonds, and R&D research notes."
+        }
+      ],
+      "processSteps": [
+        {
+          "stepNo": 1,
+          "title": "Register Project Contracts & Staffing Plans",
+          "description": "Enter contract amounts, durations, planned engineer assignments, and surety bond schedules."
+        },
+        {
+          "stepNo": 2,
+          "title": "Aggregate Actual Effort & Upcoming Deadlines",
+          "description": "As monthly inputs accumulate, SyncOps automatically computes project P&L, utilization rates, and deadline alerts."
+        },
+        {
+          "stepNo": 3,
+          "title": "Review Executive Status & Act Early",
+          "description": "Spot effort overruns or expiring bonds early to rebalance staffing and schedules proactively."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is SyncOps suited for mid-sized IT service firms and R&D organizations?",
+          "answer": "Yes. It is tailored specifically to contract-based SI/SM delivery teams and organizations running R&D grant projects."
+        },
+        {
+          "question": "Can we separate visible data for executives, project managers, and finance staff?",
+          "answer": "Yes. Built on SyncBoot's permission model, SyncOps finely scopes margin and labor-cost visibility by role and assigned projects."
+        },
+        {
+          "question": "Can we import data from our existing spreadsheets?",
+          "answer": "Yes. Bulk import templates allow you to bring in existing project lists, personnel records, and contracts seamlessly."
+        }
+      ],
+      "cliSimulation": {
+        "command": "",
+        "roleTag": "",
+        "roleSummary": "",
+        "outputLines": []
+      },
+      "mcpTools": [],
+      "dbTables": [],
+      "demoAccounts": [
+        {
+          "roleTitle": "Super Admin",
+          "accountId": "admin",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Full access to enterprise P&L, contract and bond tracking, staffing schedules, and research notes."
+        },
+        {
+          "roleTitle": "Program Manager (PMO)",
+          "accountId": "choiyj",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Focus on cross-project profitability comparison and resource utilization management."
+        },
+        {
+          "roleTitle": "Project Manager (PM)",
+          "accountId": "hongkd",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Inspect actual effort tracking and assignment schedules for owned projects."
+        },
+        {
+          "roleTitle": "Finance & Settlement Lead",
+          "accountId": "jungde",
+          "demoAccessCode": "123456",
+          "scopeSummary": "Focus on billing settlements, surety bonds, and subcontract compliance alerts."
+        }
+      ],
+      "entryLinks": [
+        {
+          "id": "ops-admin",
+          "label": "SI Operations Management Console",
+          "badgeText": "ops-admin.empasy.io",
+          "cloudUrl": "https://ops-admin.empasy.io",
+          "buttonLabel": "Open Admin Console",
+          "isPrimary": true,
+          "isDownload": false
+        }
+      ]
+    }
+  ],
+  "infraServices": []
+}
